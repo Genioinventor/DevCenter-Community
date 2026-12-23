@@ -246,3 +246,47 @@ html.theme-light, html.theme-dark, body.theme-light, body.theme-dark { color-sch
 body.page-border-animation::before { animation: none !important; }
 
 .background, .grid-overlay { background: none !important; background-image: none !important; opacity: 0 !important; }
+
+/* Copper details: frames, rules, badges and icon tiles. Red stays the main action color. */
+:root {
+  --dcx-copper-ink: var(--dcx-copper-deep);
+  --dcx-copper-line: color-mix(in srgb, var(--dcx-copper-deep) 58%, transparent);
+  --dcx-copper-soft: color-mix(in srgb, var(--dcx-copper-deep) 10%, transparent);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --dcx-copper-ink: var(--dcx-copper);
+    --dcx-copper-line: color-mix(in srgb, var(--dcx-copper) 55%, transparent);
+    --dcx-copper-soft: color-mix(in srgb, var(--dcx-copper) 12%, transparent);
+  }
+}
+.header h1, .panel-title h2, .section-title {
+  text-decoration: underline !important;
+  text-decoration-color: var(--dcx-copper-ink) !important;
+  text-decoration-thickness: 1.5px !important;
+  text-underline-offset: 9px !important;
+}
+.project-card {
+  border-top: 2px solid var(--dcx-copper-line) !important;
+}
+.project-card:hover {
+  border-color: var(--dcx-copper-ink) !important;
+}
+.project-icon, .panel-initials, .theme-option-icon {
+  border: 1px solid var(--dcx-copper-line) !important;
+  border-radius: 10px !important;
+  color: var(--dcx-copper-ink) !important;
+  background-color: var(--dcx-copper-soft) !important;
+}
+.status-badge, .panel-tags span, .panel-tags a {
+  border: 1px solid var(--dcx-copper-line) !important;
+  color: var(--dcx-copper-ink) !important;
+  background-color: var(--dcx-copper-soft) !important;
+}
+.panel-card {
+  border-top: 2px solid var(--dcx-copper-ink) !important;
+}
+.search-box:focus {
+  border-color: var(--dcx-copper-ink) !important;
+  box-shadow: 0 0 0 3px var(--dcx-copper-soft) !important;
+}
