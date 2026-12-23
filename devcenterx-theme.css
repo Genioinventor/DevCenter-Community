@@ -290,3 +290,27 @@ body.page-border-animation::before { animation: none !important; }
   border-color: var(--dcx-copper-ink) !important;
   box-shadow: 0 0 0 3px var(--dcx-copper-soft) !important;
 }
+
+/* Copper tiles and red primary actions */
+.header h1 {
+  background: none !important;
+  background-image: none !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+  -webkit-text-fill-color: currentColor !important;
+  color: var(--dcx-text) !important;
+}
+.project-icon, .panel-initials, .theme-option-icon, .status-badge, .panel-tags span, .panel-tags a {
+  background-image: none !important;
+}
+.project-link, .btn-visit, .create-website-btn {
+  background: var(--dcx-accent) !important;
+  background-image: none !important;
+  border-color: var(--dcx-accent) !important;
+  color: var(--dcx-on-accent) !important;
+  box-shadow: none !important;
+}
+.project-link:hover, .btn-visit:hover, .create-website-btn:hover {
+  background: var(--dcx-accent-hover) !important;
+  border-color: var(--dcx-accent-hover) !important;
+}
