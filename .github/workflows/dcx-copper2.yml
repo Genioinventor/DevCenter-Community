@@ -1,0 +1,48 @@
+name: Ajuste de cobre
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/dcx-copper2.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Append copper details
+        run: |
+          cat >> devcenterx-theme.css <<'DCX_COPPER'
+
+          /* Copper tiles and red primary actions */
+          .header h1 {
+            background: none !important;
+            background-image: none !important;
+            -webkit-background-clip: border-box !important;
+            background-clip: border-box !important;
+            -webkit-text-fill-color: currentColor !important;
+            color: var(--dcx-text) !important;
+          }
+          .project-icon, .panel-initials, .theme-option-icon, .status-badge, .panel-tags span, .panel-tags a {
+            background-image: none !important;
+          }
+          .project-link, .btn-visit, .create-website-btn {
+            background: var(--dcx-accent) !important;
+            background-image: none !important;
+            border-color: var(--dcx-accent) !important;
+            color: var(--dcx-on-accent) !important;
+            box-shadow: none !important;
+          }
+          .project-link:hover, .btn-visit:hover, .create-website-btn:hover {
+            background: var(--dcx-accent-hover) !important;
+            border-color: var(--dcx-accent-hover) !important;
+          }
+          DCX_COPPER
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add devcenterx-theme.css
+          git diff --cached --quiet || git commit -m "Afinar cobre en tarjetas y botones"
+          git push
