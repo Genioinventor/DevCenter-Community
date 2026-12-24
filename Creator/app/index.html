@@ -10,36 +10,36 @@
     /* ================ Layout / UI (mantengo tu diseño) ================ */
 
     :root {
-      --bg-gradient-start: #0a0a18;
-      --bg-gradient-mid: #1a1a2e;
-      --bg-gradient-end: #16213e;
+      --bg-gradient-start: #0a0f16;
+      --bg-gradient-mid: #192331;
+      --bg-gradient-end: #192331;
       --text-primary: #fff;
-      --text-secondary: #f1f5f9;
+      --text-secondary: #fbfcfe;
       --form-bg: rgba(255, 255, 255, 0.06);
-      --form-border: rgba(250, 204, 21, 0.25);
+      --form-border: rgba(138, 90, 62, 0.25);
       --input-bg: rgba(255, 255, 255, 0.09);
       --input-border: rgba(255, 255, 255, 0.12);
       --input-text: #fff;
-      --overlay-yellow: rgba(250, 204, 21, 0.08);
-      --overlay-green: rgba(34, 197, 94, 0.08);
-      --overlay-blue: rgba(59, 130, 246, 0.08);
+      --overlay-yellow: rgba(138, 90, 62, 0.08);
+      --overlay-green: rgba(31, 102, 168, 0.08);
+      --overlay-blue: rgba(109, 184, 255, 0.08);
     }
 
     @media (prefers-color-scheme: light) {
       :root {
-        --bg-gradient-start: #f0f4ff;
-        --bg-gradient-mid: #e6edff;
-        --bg-gradient-end: #dce6ff;
-        --text-primary: #1a1a2e;
-        --text-secondary: #374151;
+        --bg-gradient-start: #fbfcfe;
+        --bg-gradient-mid: #fbfcfe;
+        --bg-gradient-end: #e5e9ee;
+        --text-primary: #192331;
+        --text-secondary: #273140;
         --form-bg: rgba(255, 255, 255, 0.9);
-        --form-border: rgba(250, 204, 21, 0.4);
+        --form-border: rgba(138, 90, 62, 0.4);
         --input-bg: rgba(255, 255, 255, 0.95);
-        --input-border: rgba(102, 126, 234, 0.2);
-        --input-text: #1a1a2e;
-        --overlay-yellow: rgba(250, 204, 21, 0.03);
-        --overlay-green: rgba(34, 197, 94, 0.03);
-        --overlay-blue: rgba(59, 130, 246, 0.03);
+        --input-border: rgba(109, 184, 255, 0.2);
+        --input-text: #192331;
+        --overlay-yellow: rgba(138, 90, 62, 0.03);
+        --overlay-green: rgba(31, 102, 168, 0.03);
+        --overlay-blue: rgba(109, 184, 255, 0.03);
       }
     }
 
@@ -82,16 +82,16 @@
     }
 
     h1 {
-      color: #facc15;
+      color: #8a5a3e;
       text-align: center;
       font-size: clamp(2rem, 5vw, 2.8rem);
       margin-bottom: 2.5rem;
-      text-shadow: 0 0 25px rgba(250, 204, 21, 0.5);
-      background: linear-gradient(45deg, #facc15, #fde047);
+      text-shadow: 0 0 25px rgba(138, 90, 62, 0.5);
+      background: linear-gradient(45deg, #8a5a3e, #c99578);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
-      filter: drop-shadow(0 0 18px rgba(250, 204, 21, 0.4));
+      filter: drop-shadow(0 0 18px rgba(138, 90, 62, 0.4));
       letter-spacing: -0.5px;
       font-weight: 800;
     }
@@ -154,9 +154,9 @@
     textarea:focus,
     select:focus {
       outline: none;
-      border-color: #facc15;
+      border-color: #8a5a3e;
       background: rgba(255, 255, 255, 0.13);
-      box-shadow: 0 0 0 3px rgba(250, 204, 21, 0.18), 0 6px 20px rgba(0, 0, 0, 0.3);
+      box-shadow: 0 0 0 3px rgba(138, 90, 62, 0.18), 0 6px 20px rgba(0, 0, 0, 0.3);
       transform: translateY(-1px);
     }
 
@@ -212,7 +212,7 @@
     .submit-btn {
       width: 100%;
       padding: 1.2rem;
-      background: linear-gradient(45deg, #22c55e, #16a34a);
+      background: linear-gradient(45deg, #1f66a8, #1f66a8);
       border: none;
       border-radius: 14px;
       font-weight: 800;
@@ -222,12 +222,12 @@
       text-transform: uppercase;
       letter-spacing: 1.2px;
       transition: all .25s;
-      box-shadow: 0 10px 30px rgba(34, 197, 94, 0.28);
+      box-shadow: 0 10px 30px rgba(31, 102, 168, 0.28);
     }
 
     .submit-btn:hover {
       transform: translateY(-2px);
-      box-shadow: 0 15px 40px rgba(34, 197, 94, 0.38);
+      box-shadow: 0 15px 40px rgba(31, 102, 168, 0.38);
     }
 
     .submit-btn:active {
@@ -263,24 +263,24 @@
     }
 
     .message.success {
-      background: linear-gradient(45deg, rgba(34, 197, 94, 0.15), rgba(22, 163, 74, 0.15));
-      border: 1px solid rgba(34, 197, 94, 0.25);
-      color: #4ade80;
-      box-shadow: 0 10px 25px rgba(34, 197, 94, 0.18)
+      background: linear-gradient(45deg, rgba(31, 102, 168, 0.15), rgba(31, 102, 168, 0.15));
+      border: 1px solid rgba(31, 102, 168, 0.25);
+      color: #6db8ff;
+      box-shadow: 0 10px 25px rgba(31, 102, 168, 0.18)
     }
 
     .message.error {
-      background: linear-gradient(45deg, rgba(239, 68, 68, 0.15), rgba(220, 38, 38, 0.15));
-      border: 1px solid rgba(239, 68, 68, 0.25);
-      color: #f87171;
-      box-shadow: 0 10px 25px rgba(239, 68, 68, 0.18)
+      background: linear-gradient(45deg, rgba(255, 98, 87, 0.15), rgba(179, 38, 30, 0.15));
+      border: 1px solid rgba(255, 98, 87, 0.25);
+      color: #ff7b70;
+      box-shadow: 0 10px 25px rgba(255, 98, 87, 0.18)
     }
 
     .message.loading {
-      background: linear-gradient(45deg, rgba(59, 130, 246, 0.15), rgba(37, 99, 235, 0.15));
-      border: 1px solid rgba(59, 130, 246, 0.25);
-      color: #60a5fa;
-      box-shadow: 0 10px 25px rgba(59, 130, 246, 0.18)
+      background: linear-gradient(45deg, rgba(109, 184, 255, 0.15), rgba(31, 102, 168, 0.15));
+      border: 1px solid rgba(109, 184, 255, 0.25);
+      color: #6db8ff;
+      box-shadow: 0 10px 25px rgba(109, 184, 255, 0.18)
     }
 
     .loading-dots::after {
@@ -312,7 +312,7 @@
     .preview-container {
       background: rgba(255, 255, 255, 0.05);
       backdrop-filter: blur(12px);
-      border: 1px solid rgba(250, 204, 21, 0.18);
+      border: 1px solid rgba(138, 90, 62, 0.18);
       padding: 1.2rem;
       border-radius: 16px;
       margin-bottom: 1rem;
@@ -328,7 +328,7 @@
     }
 
     .preview-title {
-      color: #facc15;
+      color: #8a5a3e;
       font-size: 1.05rem;
       font-weight: 800;
       margin-bottom: .8rem;
@@ -350,14 +350,14 @@
     }
 
     .preview-card .url {
-      color: #60a5fa;
+      color: #6db8ff;
       font-size: .88rem;
       margin-bottom: .6rem;
       word-break: break-all
     }
 
     .preview-card .description {
-      color: #cbd5e1;
+      color: #d5dce4;
       font-size: 0.92rem;
       margin-bottom: .6rem
     }
@@ -371,12 +371,12 @@
     }
 
     .preview-card .tag {
-      background: rgba(59, 130, 246, 0.14);
-      color: #60a5fa;
+      background: rgba(109, 184, 255, 0.14);
+      color: #6db8ff;
       padding: .28rem .6rem;
       border-radius: 12px;
       font-size: .78rem;
-      border: 1px solid rgba(59, 130, 246, 0.18)
+      border: 1px solid rgba(109, 184, 255, 0.18)
     }
 
     .preview-card .status-badge {
@@ -391,13 +391,13 @@
 
     .preview-card .initials {
       float: right;
-      background: rgba(250, 204, 21, 0.14);
-      color: #facc15;
+      background: rgba(138, 90, 62, 0.14);
+      color: #8a5a3e;
       padding: .3rem .6rem;
       border-radius: 50%;
       font-weight: 800;
       font-size: .78rem;
-      border: 1px solid rgba(250, 204, 21, 0.18)
+      border: 1px solid rgba(138, 90, 62, 0.18)
     }
 
     @media(max-width:768px) {
@@ -506,69 +506,69 @@
 
     /* ================ Status styles (mantengo muchas, pero la UI solo mostrará las 10 que pediste) ================ */
     .status-activo {
-      background: rgba(34, 197, 94, 0.15);
-      color: #047857;
-      border: 1px solid rgba(34, 197, 94, 0.22);
+      background: rgba(31, 102, 168, 0.15);
+      color: #174f84;
+      border: 1px solid rgba(31, 102, 168, 0.22);
     }
 
     .status-oficial {
-      background: rgba(34, 197, 94, 0.18);
-      color: #0b3b1f;
-      border: 1px solid rgba(34, 197, 94, 0.25);
+      background: rgba(31, 102, 168, 0.18);
+      color: #174f84;
+      border: 1px solid rgba(31, 102, 168, 0.25);
     }
 
     .status-community {
-      background: rgba(99, 102, 241, 0.14);
-      color: #6366f1;
-      border: 1px solid rgba(99, 102, 241, 0.2);
+      background: rgba(109, 184, 255, 0.14);
+      color: #6db8ff;
+      border: 1px solid rgba(109, 184, 255, 0.2);
     }
 
     .status-beta {
-      background: rgba(251, 191, 36, 0.18);
-      color: #fbbf24;
-      border: 1px solid rgba(251, 191, 36, 0.25);
+      background: rgba(201, 149, 120, 0.18);
+      color: #c99578;
+      border: 1px solid rgba(201, 149, 120, 0.25);
     }
 
     .status-stable {
-      background: rgba(16, 185, 129, 0.12);
-      color: #10b981;
-      border: 1px solid rgba(16, 185, 129, 0.18);
+      background: rgba(31, 102, 168, 0.12);
+      color: #1f66a8;
+      border: 1px solid rgba(31, 102, 168, 0.18);
     }
 
     .status-experimental {
-      background: rgba(236, 72, 153, 0.14);
-      color: #ec4899;
-      border: 1px solid rgba(236, 72, 153, 0.2);
+      background: rgba(255, 98, 87, 0.14);
+      color: #ff6257;
+      border: 1px solid rgba(255, 98, 87, 0.2);
     }
 
     .status-premium {
-      background: rgba(217, 119, 6, 0.14);
-      color: #d97706;
-      border: 1px solid rgba(217, 119, 6, 0.2);
+      background: rgba(138, 90, 62, 0.14);
+      color: #8a5a3e;
+      border: 1px solid rgba(138, 90, 62, 0.2);
     }
 
     .status-free {
-      background: rgba(34, 197, 94, 0.12);
-      color: #16a34a;
-      border: 1px solid rgba(34, 197, 94, 0.18);
+      background: rgba(31, 102, 168, 0.12);
+      color: #1f66a8;
+      border: 1px solid rgba(31, 102, 168, 0.18);
     }
 
     .status-demo {
-      background: rgba(2, 132, 199, 0.14);
-      color: #0284c7;
-      border: 1px solid rgba(2, 132, 199, 0.2);
+      background: rgba(31, 102, 168, 0.14);
+      color: #1f66a8;
+      border: 1px solid rgba(31, 102, 168, 0.2);
     }
 
     .status-urgent {
-      background: rgba(239, 68, 68, 0.14);
-      color: #ef4444;
-      border: 1px solid rgba(239, 68, 68, 0.2);
+      background: rgba(255, 98, 87, 0.14);
+      color: #ff6257;
+      border: 1px solid rgba(255, 98, 87, 0.2);
     }
 
     .status-archived {
-      background: rgba(71, 85, 105, 0.12);
-      color: #475569;
-      border: 1px solid rgba(71, 85, 105, 0.18);
+      background: rgba(74, 87, 103, 0.12);
+      color: #4a5767;
+      border: 1px solid rgba(74, 87, 103, 0.18);
     }
 
     /* small helper style for cooldown display */
@@ -577,13 +577,13 @@
       padding: 10px;
       border-radius: 10px;
       background: rgba(255, 255, 255, 0.03);
-      color: #e2e8f0;
+      color: #e5e9ee;
       border: 1px solid rgba(255, 255, 255, 0.04);
       font-weight: 700;
       text-align: center
     }
   </style>
-  <link rel="stylesheet" href="../../devcenterx-theme.css?v=6">
+  <link rel="stylesheet" href="../../devcenterx-theme.css?v=9">
 </head>
 
 
@@ -615,8 +615,8 @@
     <div class="container">
       <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px;">
         <a href="../select.html" style="display: inline-flex; align-items: center; gap: 8px; padding: 10px 20px; 
-           background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; 
-           border-radius: 10px; font-weight: 600; box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3); 
+           background: linear-gradient(135deg, #6db8ff 0%, #4a5767 100%); color: white; text-decoration: none; 
+           border-radius: 10px; font-weight: 600; box-shadow: 0 8px 20px rgba(109, 184, 255, 0.3); 
            transition: all 0.3s ease;">
           ← Volver
         </a>
@@ -698,10 +698,10 @@
             <div style="margin-top:14px;display:grid;gap:10px;grid-template-columns:1fr 1fr;">
               <a id="goDev" href="/" rel="noopener"
                 class="submit-btn"
-                style="text-align:center;background:linear-gradient(45deg,#667eea,#764ba2);box-shadow:0 8px 25px rgba(118,75,162,0.25);">Abrir
+                style="text-align:center;background:linear-gradient(45deg,#6db8ff,#4a5767);box-shadow:0 8px 25px rgba(74, 87, 103, 0.25);">Abrir
                 DevCenter</a>
-              <a id="myProjectsBtn" href="my-projects.html" onclick="localStorage.setItem('myProjectsReturnTo', 'app')" class="submit-btn" style="display:none;text-align:center;background:linear-gradient(45deg,#22c55e,#16a34a);box-shadow:0 8px 25px rgba(34,197,94,0.25);">Gestionar Mis Proyectos</a>
-              <a id="adminBtn" href="admin.html" class="submit-btn" style="display:none;text-align:center;background:linear-gradient(45deg,#ef4444,#dc2626);box-shadow:0 8px 25px rgba(239,68,68,0.25);">Gestión de Proyectos</a>
+              <a id="myProjectsBtn" href="my-projects.html" onclick="localStorage.setItem('myProjectsReturnTo', 'app')" class="submit-btn" style="display:none;text-align:center;background:linear-gradient(45deg,#1f66a8,#1f66a8);box-shadow:0 8px 25px rgba(31, 102, 168, 0.25);">Gestionar Mis Proyectos</a>
+              <a id="adminBtn" href="admin.html" class="submit-btn" style="display:none;text-align:center;background:linear-gradient(45deg,#ff6257,#b3261e);box-shadow:0 8px 25px rgba(255, 98, 87, 0.25);">Gestión de Proyectos</a>
             </div>
 
             <div id="message" class="message" style="margin-top:12px"></div>
@@ -714,19 +714,19 @@
     <div id="jsonModal"
       style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.75);backdrop-filter:blur(6px);align-items:center;justify-content:center;z-index:9999;padding:20px;">
       <div
-        style="max-width:1100px;width:100%;background:#0b0b0b;border-radius:12px;padding:18px;border:1px solid rgba(255,255,255,0.06);box-shadow:0 20px 60px rgba(0,0,0,0.6);">
+        style="max-width:1100px;width:100%;background:#0a0f16;border-radius:12px;padding:18px;border:1px solid rgba(255,255,255,0.06);box-shadow:0 20px 60px rgba(0,0,0,0.6);">
         <div style="display:flex;gap:12px;align-items:center;margin-bottom:12px;">
-          <h3 style="margin:0;color:#facc15;">Editor JSON (secreto)</h3>
-          <div style="margin-left:auto;color:#9ca3af;font-size:0.9rem;">Bin: <code id="binIdDisplay"
-              style="background:transparent;color:#60a5fa;">68af329cae596e708fd92637</code></div>
+          <h3 style="margin:0;color:#8a5a3e;">Editor JSON (secreto)</h3>
+          <div style="margin-left:auto;color:#9aa6b6;font-size:0.9rem;">Bin: <code id="binIdDisplay"
+              style="background:transparent;color:#6db8ff;">68af329cae596e708fd92637</code></div>
         </div>
         <textarea id="jsonEditor" spellcheck="false"
-          style="width:100%;height:420px;padding:12px;border-radius:8px;background:#050507;color:#e6eef8;border:1px solid rgba(255,255,255,0.04);font-family:monospace;font-size:13px;line-height:1.4;"></textarea>
+          style="width:100%;height:420px;padding:12px;border-radius:8px;background:#0a0f16;color:#e5e9ee;border:1px solid rgba(255,255,255,0.04);font-family:monospace;font-size:13px;line-height:1.4;"></textarea>
         <div style="display:flex;gap:10px;margin-top:12px;">
           <button id="saveJsonBtn" class="submit-btn" style="flex:0 0 140px;">Guardar JSON</button>
           <button id="closeJsonBtn" class="submit-btn"
-            style="flex:0 0 120px;background:linear-gradient(45deg,#ef4444,#dc2626);">Cancelar</button>
-          <div id="jsonModalMsg" style="margin-left:auto;align-self:center;color:#9ca3af;"></div>
+            style="flex:0 0 120px;background:linear-gradient(45deg,#ff6257,#b3261e);">Cancelar</button>
+          <div id="jsonModalMsg" style="margin-left:auto;align-self:center;color:#9aa6b6;"></div>
         </div>
       </div>
     </div>

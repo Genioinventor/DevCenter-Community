@@ -333,7 +333,7 @@ window.REVIEWS_BIN_ID = REVIEWS_BIN_ID;
       .promoted-header h2 {
         font-size: 2rem;
         font-weight: 700;
-        background: linear-gradient(135deg, #ff6b6b, #feca57, #ff9ff3, #54a0ff);
+        background: linear-gradient(135deg, #ff7b70, #c99578, #d5dce4, #6db8ff);
         background-size: 300% 300%;
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
@@ -343,7 +343,7 @@ window.REVIEWS_BIN_ID = REVIEWS_BIN_ID;
       }
       
       .promoted-label {
-        background: linear-gradient(45deg, #ff416c, #ff4b2b);
+        background: linear-gradient(45deg, #ff6257, #ff6257);
         color: white;
         padding: 8px 16px;
         border-radius: 20px;
@@ -351,7 +351,7 @@ window.REVIEWS_BIN_ID = REVIEWS_BIN_ID;
         font-weight: 800;
         letter-spacing: 1px;
         text-transform: uppercase;
-        box-shadow: 0 4px 15px rgba(255, 65, 108, 0.4);
+        box-shadow: 0 4px 15px rgba(255, 98, 87, 0.4);
         animation: pulse 2s infinite;
       }
       
@@ -368,7 +368,7 @@ window.REVIEWS_BIN_ID = REVIEWS_BIN_ID;
       }
       
       .promoted-card {
-        background: linear-gradient(135deg, rgba(255, 107, 107, 0.1), rgba(255, 155, 243, 0.1));
+        background: linear-gradient(135deg, rgba(255, 123, 112, 0.1), rgba(213, 220, 228, 0.1));
         backdrop-filter: blur(20px);
         border: 2px solid transparent;
         background-clip: padding-box;
@@ -385,7 +385,7 @@ window.REVIEWS_BIN_ID = REVIEWS_BIN_ID;
         position: absolute;
         inset: 0;
         padding: 2px;
-        background: linear-gradient(45deg, #ff6b6b, #feca57, #ff9ff3, #54a0ff);
+        background: linear-gradient(45deg, #ff7b70, #c99578, #d5dce4, #6db8ff);
         border-radius: 24px;
         mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
         mask-composite: exclude;
@@ -399,14 +399,14 @@ window.REVIEWS_BIN_ID = REVIEWS_BIN_ID;
       
       .promoted-card:hover {
         transform: translateY(-10px) scale(1.02);
-        box-shadow: 0 40px 80px rgba(255, 107, 107, 0.3);
+        box-shadow: 0 40px 80px rgba(255, 123, 112, 0.3);
       }
       
       .promoted-ribbon {
         position: absolute;
         top: 20px;
         right: -10px;
-        background: linear-gradient(45deg, #ff4757, #ff3742);
+        background: linear-gradient(45deg, #ff6257, #ff6257);
         color: white;
         padding: 8px 25px;
         font-size: 0.8rem;
@@ -414,7 +414,7 @@ window.REVIEWS_BIN_ID = REVIEWS_BIN_ID;
         text-transform: uppercase;
         letter-spacing: 1px;
         transform: rotate(10deg);
-        box-shadow: 0 4px 10px rgba(255, 71, 87, 0.4);
+        box-shadow: 0 4px 10px rgba(255, 98, 87, 0.4);
         z-index: 10;
       }
       
@@ -424,8 +424,8 @@ window.REVIEWS_BIN_ID = REVIEWS_BIN_ID;
       }
       
       .promoted-card .project-icon {
-        background: linear-gradient(135deg, #ff6b6b, #ff4757);
-        box-shadow: 0 8px 25px rgba(255, 107, 107, 0.4);
+        background: linear-gradient(135deg, #ff7b70, #ff6257);
+        box-shadow: 0 8px 25px rgba(255, 123, 112, 0.4);
       }
       
       .promoted-card .project-title h3 {
@@ -434,14 +434,14 @@ window.REVIEWS_BIN_ID = REVIEWS_BIN_ID;
       }
       
       .promoted-card .project-link {
-        background: linear-gradient(135deg, #ff6b6b, #ff4757);
-        box-shadow: 0 8px 25px rgba(255, 107, 107, 0.4);
+        background: linear-gradient(135deg, #ff7b70, #ff6257);
+        box-shadow: 0 8px 25px rgba(255, 123, 112, 0.4);
         transition: all 0.3s ease;
       }
       
       .promoted-card .project-link:hover {
         transform: scale(1.1);
-        box-shadow: 0 12px 35px rgba(255, 107, 107, 0.6);
+        box-shadow: 0 12px 35px rgba(255, 123, 112, 0.6);
       }
       
       @media (max-width: 992px) {
@@ -587,7 +587,7 @@ window.REVIEWS_BIN_ID = REVIEWS_BIN_ID;
     favBtn.style.cursor = 'pointer';
     favBtn.style.padding = '0';
     favBtn.style.marginLeft = '6px';
-    favBtn.innerHTML = '<span style="font-size:2rem;color:#facc15;">' + (isFavorite(project) ? '&#9733;' : '&#9734;') + '</span>';
+    favBtn.innerHTML = '<span style="font-size:2rem;color:#8a5a3e;">' + (isFavorite(project) ? '&#9733;' : '&#9734;') + '</span>';
     favBtn.onclick = (e) => {
       e.stopPropagation();
       e.preventDefault();
@@ -899,7 +899,7 @@ window.REVIEWS_BIN_ID = REVIEWS_BIN_ID;
       favBtn.style.cursor = 'pointer';
       favBtn.style.padding = '0';
       favBtn.style.marginLeft = '6px';
-      favBtn.innerHTML = '<span style="font-size:2rem;color:#facc15;">&#9733;</span>';
+      favBtn.innerHTML = '<span style="font-size:2rem;color:#8a5a3e;">&#9733;</span>';
       favBtn.onclick = (e) => {
         e.stopPropagation();
         e.preventDefault();
@@ -1032,7 +1032,7 @@ window.REVIEWS_BIN_ID = REVIEWS_BIN_ID;
     favBtn.style.cursor = 'pointer';
     favBtn.style.padding = '0';
     favBtn.style.marginLeft = '6px';
-    favBtn.innerHTML = '<span style="font-size:2rem;color:#facc15;">' + (isFavorite(project) ? '&#9733;' : '&#9734;') + '</span>';
+    favBtn.innerHTML = '<span style="font-size:2rem;color:#8a5a3e;">' + (isFavorite(project) ? '&#9733;' : '&#9734;') + '</span>';
     favBtn.onclick = (e) => {
       e.stopPropagation();
       e.preventDefault();
@@ -1275,15 +1275,15 @@ window.REVIEWS_BIN_ID = REVIEWS_BIN_ID;
         width: 100%;
         max-height: 90vh;
         overflow-y: auto;
-        background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+        background: linear-gradient(135deg, #192331 0%, #192331 100%);
         border-radius: 16px;
         padding: 30px;
-        border: 1px solid rgba(250, 204, 21, 0.3);
+        border: 1px solid rgba(138, 90, 62, 0.3);
         box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
         scrollbar-width: thin;
-        scrollbar-color: rgba(250, 204, 21, 0.5) rgba(0, 0, 0, 0.3);
+        scrollbar-color: rgba(138, 90, 62, 0.5) rgba(0, 0, 0, 0.3);
       ">
-        <h2 style="color: #facc15; margin: 0 0 20px 0; font-size: 1.8rem; text-align: center;">
+        <h2 style="color: #8a5a3e; margin: 0 0 20px 0; font-size: 1.8rem; text-align: center;">
           🔧 DevCenter Manager
         </h2>
         
@@ -1318,7 +1318,7 @@ window.REVIEWS_BIN_ID = REVIEWS_BIN_ID;
           <button id="dcAddBtn" style="
             width: 100%;
             padding: 12px;
-            background: linear-gradient(45deg, #22c55e, #16a34a);
+            background: linear-gradient(45deg, #1f66a8, #1f66a8);
             border: none;
             border-radius: 8px;
             color: white;
@@ -1330,14 +1330,14 @@ window.REVIEWS_BIN_ID = REVIEWS_BIN_ID;
         
         <div style="background: rgba(0, 0, 0, 0.3); padding: 20px; border-radius: 12px; margin-bottom: 20px; max-height: 300px; overflow-y: auto;">
           <h3 style="color: #fff; margin: 0 0 15px 0; font-size: 1.1rem;">URLs Existentes</h3>
-          <div id="dcUrlList" style="color: #cbd5e1;"></div>
+          <div id="dcUrlList" style="color: #d5dce4;"></div>
         </div>
         
         <div style="display: flex; gap: 10px;">
           <button id="dcCloseBtn" style="
             flex: 1;
             padding: 12px;
-            background: linear-gradient(45deg, #ef4444, #dc2626);
+            background: linear-gradient(45deg, #ff6257, #b3261e);
             border: none;
             border-radius: 8px;
             color: white;
@@ -1398,7 +1398,7 @@ window.REVIEWS_BIN_ID = REVIEWS_BIN_ID;
     // Renderizar lista de URLs
     function renderUrlList() {
       if (Object.keys(currentData).length === 0) {
-        urlList.innerHTML = '<p style="color: #64748b; text-align: center;">No hay URLs guardadas</p>';
+        urlList.innerHTML = '<p style="color: #4a5767; text-align: center;">No hay URLs guardadas</p>';
         return;
       }
       
@@ -1413,15 +1413,15 @@ window.REVIEWS_BIN_ID = REVIEWS_BIN_ID;
           margin-bottom: 8px;
         ">
           <div style="flex: 1;">
-            <strong style="color: #facc15;">${key}:</strong>
-            <a href="${url}" target="_blank" style="color: #60a5fa; margin-left: 8px; word-break: break-all;">${url}</a>
+            <strong style="color: #8a5a3e;">${key}:</strong>
+            <a href="${url}" target="_blank" style="color: #6db8ff; margin-left: 8px; word-break: break-all;">${url}</a>
           </div>
           <button class="dc-delete-btn" data-key="${key}" style="
             padding: 6px 12px;
-            background: rgba(239, 68, 68, 0.2);
-            border: 1px solid rgba(239, 68, 68, 0.4);
+            background: rgba(255, 98, 87, 0.2);
+            border: 1px solid rgba(255, 98, 87, 0.4);
             border-radius: 6px;
-            color: #f87171;
+            color: #ff7b70;
             cursor: pointer;
             font-size: 0.85rem;
             font-weight: 600;
@@ -1440,12 +1440,12 @@ window.REVIEWS_BIN_ID = REVIEWS_BIN_ID;
       messageBox.textContent = text;
       messageBox.style.display = 'block';
       messageBox.style.background = type === 'success' 
-        ? 'linear-gradient(45deg, rgba(34, 197, 94, 0.2), rgba(22, 163, 74, 0.2))'
-        : 'linear-gradient(45deg, rgba(239, 68, 68, 0.2), rgba(220, 38, 38, 0.2))';
-      messageBox.style.color = type === 'success' ? '#4ade80' : '#f87171';
+        ? 'linear-gradient(45deg, rgba(31, 102, 168, 0.2), rgba(31, 102, 168, 0.2))'
+        : 'linear-gradient(45deg, rgba(255, 98, 87, 0.2), rgba(179, 38, 30, 0.2))';
+      messageBox.style.color = type === 'success' ? '#6db8ff' : '#ff7b70';
       messageBox.style.border = type === 'success' 
-        ? '1px solid rgba(34, 197, 94, 0.3)'
-        : '1px solid rgba(239, 68, 68, 0.3)';
+        ? '1px solid rgba(31, 102, 168, 0.3)'
+        : '1px solid rgba(255, 98, 87, 0.3)';
       
       setTimeout(() => {
         messageBox.style.display = 'none';

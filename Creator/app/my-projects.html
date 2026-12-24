@@ -7,42 +7,42 @@
   <script src="../../bin-config.js"></script>
   <style>
     :root {
-      --bg-gradient-start: #0a0a18;
-      --bg-gradient-mid: #1a1a2e;
-      --bg-gradient-end: #16213e;
+      --bg-gradient-start: #0a0f16;
+      --bg-gradient-mid: #192331;
+      --bg-gradient-end: #192331;
       --text-primary: #fff;
-      --text-secondary: #a1a1aa;
-      --text-description: #d4d4d8;
-      --card-bg: rgba(30, 30, 45, 0.95);
-      --card-border: rgba(102, 126, 234, 0.2);
-      --overlay-1: rgba(102, 126, 234, 0.08);
-      --overlay-2: rgba(250, 204, 21, 0.05);
-      --modal-bg-start: #18181b;
-      --modal-bg-end: #1f1f23;
+      --text-secondary: #9aa6b6;
+      --text-description: #d5dce4;
+      --card-bg: rgba(25, 35, 49, 0.95);
+      --card-border: rgba(109, 184, 255, 0.2);
+      --overlay-1: rgba(109, 184, 255, 0.08);
+      --overlay-2: rgba(138, 90, 62, 0.05);
+      --modal-bg-start: #111823;
+      --modal-bg-end: #111823;
       --input-bg: rgba(255, 255, 255, 0.08);
       --input-border: rgba(255, 255, 255, 0.15);
       --input-text: #fff;
-      --label-color: #e4e4e7;
+      --label-color: #e5e9ee;
     }
 
     @media (prefers-color-scheme: light) {
       :root {
-        --bg-gradient-start: #f0f4ff;
-        --bg-gradient-mid: #e6edff;
-        --bg-gradient-end: #dce6ff;
-        --text-primary: #1a1a2e;
-        --text-secondary: #4b5563;
-        --text-description: #374151;
+        --bg-gradient-start: #fbfcfe;
+        --bg-gradient-mid: #fbfcfe;
+        --bg-gradient-end: #e5e9ee;
+        --text-primary: #192331;
+        --text-secondary: #4a5767;
+        --text-description: #273140;
         --card-bg: rgba(255, 255, 255, 0.95);
-        --card-border: rgba(102, 126, 234, 0.3);
-        --overlay-1: rgba(102, 126, 234, 0.05);
-        --overlay-2: rgba(250, 204, 21, 0.03);
-        --modal-bg-start: #f9fafb;
-        --modal-bg-end: #f3f4f6;
+        --card-border: rgba(109, 184, 255, 0.3);
+        --overlay-1: rgba(109, 184, 255, 0.05);
+        --overlay-2: rgba(138, 90, 62, 0.03);
+        --modal-bg-start: #fbfcfe;
+        --modal-bg-end: #fbfcfe;
         --input-bg: rgba(255, 255, 255, 0.9);
-        --input-border: rgba(102, 126, 234, 0.2);
-        --input-text: #1a1a2e;
-        --label-color: #374151;
+        --input-border: rgba(109, 184, 255, 0.2);
+        --input-text: #192331;
+        --label-color: #273140;
       }
     }
 
@@ -111,15 +111,15 @@
     }
 
     h1 {
-      color: #facc15;
+      color: #8a5a3e;
       text-align: center;
       font-size: clamp(1.8rem, 4vw, 3rem);
       margin: 0;
-      text-shadow: 0 0 30px rgba(250, 204, 21, 0.6), 
+      text-shadow: 0 0 30px rgba(138, 90, 62, 0.6), 
                    0 4px 20px rgba(0, 0, 0, 0.4);
       font-weight: 900;
       letter-spacing: -1px;
-      background: linear-gradient(135deg, #facc15 0%, #fde047 100%);
+      background: linear-gradient(135deg, #8a5a3e 0%, #c99578 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
@@ -128,15 +128,15 @@
     .profile-icon {
       width: 54px;
       height: 54px;
-      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      background: linear-gradient(135deg, #6db8ff 0%, #4a5767 100%);
       border-radius: 50%;
       display: flex;
       align-items: center;
       justify-content: center;
       cursor: pointer;
       transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-      box-shadow: 0 8px 25px rgba(102, 126, 234, 0.35),
-                  0 0 0 0 rgba(102, 126, 234, 0.4);
+      box-shadow: 0 8px 25px rgba(109, 184, 255, 0.35),
+                  0 0 0 0 rgba(109, 184, 255, 0.4);
       position: relative;
       overflow: hidden;
     }
@@ -156,8 +156,8 @@
 
     .profile-icon:hover {
       transform: translateY(-4px) scale(1.08);
-      box-shadow: 0 12px 35px rgba(102, 126, 234, 0.5),
-                  0 0 0 8px rgba(102, 126, 234, 0.15);
+      box-shadow: 0 12px 35px rgba(109, 184, 255, 0.5),
+                  0 0 0 8px rgba(109, 184, 255, 0.15);
     }
 
     .profile-icon:active {
@@ -215,18 +215,18 @@
     }
 
     .back-btn {
-      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-      box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
+      background: linear-gradient(135deg, #6db8ff 0%, #4a5767 100%);
+      box-shadow: 0 10px 25px rgba(109, 184, 255, 0.3);
     }
 
     .sync-btn {
-      background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
-      box-shadow: 0 10px 25px rgba(34, 197, 94, 0.3);
+      background: linear-gradient(135deg, #1f66a8 0%, #1f66a8 100%);
+      box-shadow: 0 10px 25px rgba(31, 102, 168, 0.3);
     }
 
     .add-btn {
-      background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
-      box-shadow: 0 10px 25px rgba(245, 158, 11, 0.3);
+      background: linear-gradient(135deg, #8a5a3e 0%, #8a5a3e 100%);
+      box-shadow: 0 10px 25px rgba(138, 90, 62, 0.3);
       margin-left: auto;
     }
 
@@ -263,7 +263,7 @@
       left: 0;
       right: 0;
       height: 2px;
-      background: linear-gradient(90deg, transparent, rgba(250, 204, 21, 0.5), transparent);
+      background: linear-gradient(90deg, transparent, rgba(138, 90, 62, 0.5), transparent);
       opacity: 0;
       transition: opacity 0.3s;
     }
@@ -273,13 +273,13 @@
     }
 
     .project-card.pending {
-      border: 1px solid rgba(251, 191, 36, 0.4);
-      background: rgba(251, 191, 36, 0.06);
+      border: 1px solid rgba(201, 149, 120, 0.4);
+      background: rgba(201, 149, 120, 0.06);
     }
 
     .project-card.synced {
-      border: 1px solid rgba(34, 197, 94, 0.4);
-      background: rgba(34, 197, 94, 0.06);
+      border: 1px solid rgba(31, 102, 168, 0.4);
+      background: rgba(31, 102, 168, 0.06);
     }
 
     .sync-badge {
@@ -296,23 +296,23 @@
     }
 
     .sync-badge.pending {
-      background: rgba(251, 191, 36, 0.25);
-      color: #fbbf24;
-      border: 1px solid rgba(251, 191, 36, 0.4);
-      box-shadow: 0 4px 12px rgba(251, 191, 36, 0.2);
+      background: rgba(201, 149, 120, 0.25);
+      color: #c99578;
+      border: 1px solid rgba(201, 149, 120, 0.4);
+      box-shadow: 0 4px 12px rgba(201, 149, 120, 0.2);
     }
 
     .sync-badge.synced {
-      background: rgba(34, 197, 94, 0.25);
-      color: #22c55e;
-      border: 1px solid rgba(34, 197, 94, 0.4);
-      box-shadow: 0 4px 12px rgba(34, 197, 94, 0.2);
+      background: rgba(31, 102, 168, 0.25);
+      color: #1f66a8;
+      border: 1px solid rgba(31, 102, 168, 0.4);
+      box-shadow: 0 4px 12px rgba(31, 102, 168, 0.2);
     }
 
     .project-card:hover {
-      border-color: rgba(250, 204, 21, 0.5);
+      border-color: rgba(138, 90, 62, 0.5);
       box-shadow: 0 16px 48px rgba(0, 0, 0, 0.4),
-                  0 0 0 1px rgba(250, 204, 21, 0.1),
+                  0 0 0 1px rgba(138, 90, 62, 0.1),
                   inset 0 1px 0 rgba(255, 255, 255, 0.15);
       transform: translateY(-4px);
     }
@@ -328,15 +328,15 @@
 
     .project-title { 
       font-size: 1.5rem; 
-      color: #facc15; 
+      color: #8a5a3e; 
       margin-bottom: 12px; 
       font-weight: 800;
       letter-spacing: -0.5px;
-      text-shadow: 0 2px 8px rgba(250, 204, 21, 0.3);
+      text-shadow: 0 2px 8px rgba(138, 90, 62, 0.3);
     }
     
     .project-url { 
-      color: #60a5fa; 
+      color: #6db8ff; 
       font-size: 0.95rem; 
       word-break: break-all; 
       margin-bottom: 12px;
@@ -345,12 +345,12 @@
     }
 
     .project-url:hover {
-      color: #93c5fd;
+      color: #8fd0ff;
       text-decoration: underline;
     }
     
     .project-description { 
-      color: #d4d4d8; 
+      color: #d5dce4; 
       margin-bottom: 14px; 
       line-height: 1.6;
       font-size: 1rem;
@@ -364,20 +364,20 @@
     }
     
     .tag { 
-      background: rgba(59, 130, 246, 0.15); 
-      color: #93c5fd; 
+      background: rgba(109, 184, 255, 0.15); 
+      color: #8fd0ff; 
       padding: 6px 14px; 
       border-radius: 12px; 
       font-size: 0.85rem;
       font-weight: 700;
-      border: 1px solid rgba(59, 130, 246, 0.3);
+      border: 1px solid rgba(109, 184, 255, 0.3);
       transition: all 0.2s;
       letter-spacing: 0.3px;
     }
 
     .tag:hover {
-      background: rgba(59, 130, 246, 0.25);
-      border-color: rgba(59, 130, 246, 0.5);
+      background: rgba(109, 184, 255, 0.25);
+      border-color: rgba(109, 184, 255, 0.5);
       transform: translateY(-1px);
     }
 
@@ -393,7 +393,7 @@
 
     .project-meta { 
       font-size: 0.9rem; 
-      color: #a1a1aa; 
+      color: #9aa6b6; 
       margin-top: 12px;
       font-weight: 500;
     }
@@ -429,16 +429,16 @@
     }
 
     .btn-edit {
-      background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+      background: linear-gradient(135deg, #1f66a8 0%, #1f66a8 100%);
       color: white;
       margin-right: 10px;
-      box-shadow: 0 6px 16px rgba(34, 197, 94, 0.3);
+      box-shadow: 0 6px 16px rgba(31, 102, 168, 0.3);
     }
 
     .btn-delete {
-      background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+      background: linear-gradient(135deg, #ff6257 0%, #b3261e 100%);
       color: white;
-      box-shadow: 0 6px 16px rgba(239, 68, 68, 0.3);
+      box-shadow: 0 6px 16px rgba(255, 98, 87, 0.3);
     }
 
     .btn:hover { 
@@ -450,11 +450,11 @@
     }
 
     .btn-edit:hover {
-      box-shadow: 0 8px 22px rgba(34, 197, 94, 0.45);
+      box-shadow: 0 8px 22px rgba(31, 102, 168, 0.45);
     }
 
     .btn-delete:hover {
-      box-shadow: 0 8px 22px rgba(239, 68, 68, 0.45);
+      box-shadow: 0 8px 22px rgba(255, 98, 87, 0.45);
     }
 
     .modal {
@@ -502,18 +502,18 @@
       width: 100%;
       max-height: 90vh;
       overflow-y: auto;
-      border: 1px solid rgba(250, 204, 21, 0.3);
+      border: 1px solid rgba(138, 90, 62, 0.3);
       box-shadow: 0 25px 70px rgba(0, 0, 0, 0.7),
                   inset 0 1px 0 rgba(255, 255, 255, 0.1);
     }
 
     .modal h2 { 
-      color: #facc15; 
+      color: #8a5a3e; 
       margin-bottom: 24px;
       font-size: 1.75rem;
       font-weight: 800;
       letter-spacing: -0.5px;
-      text-shadow: 0 2px 10px rgba(250, 204, 21, 0.3);
+      text-shadow: 0 2px 10px rgba(138, 90, 62, 0.3);
     }
 
     .form-group { 
@@ -563,9 +563,9 @@
 
     input:focus, textarea:focus, select:focus {
       outline: none;
-      border-color: #facc15;
+      border-color: #8a5a3e;
       background: rgba(255, 255, 255, 0.14);
-      box-shadow: 0 0 0 4px rgba(250, 204, 21, 0.2), 
+      box-shadow: 0 0 0 4px rgba(138, 90, 62, 0.2), 
                   0 6px 20px rgba(0, 0, 0, 0.3);
       transform: translateY(-2px);
     }
@@ -588,7 +588,7 @@
 
     .btn-save {
       flex: 1;
-      background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+      background: linear-gradient(135deg, #1f66a8 0%, #1f66a8 100%);
       color: white;
       padding: 15px;
       border: none;
@@ -597,7 +597,7 @@
       cursor: pointer;
       font-size: 1.05rem;
       transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-      box-shadow: 0 8px 22px rgba(34, 197, 94, 0.3);
+      box-shadow: 0 8px 22px rgba(31, 102, 168, 0.3);
       letter-spacing: 0.3px;
       position: relative;
       overflow: hidden;
@@ -623,7 +623,7 @@
 
     .btn-save:hover {
       transform: translateY(-3px);
-      box-shadow: 0 12px 30px rgba(34, 197, 94, 0.4);
+      box-shadow: 0 12px 30px rgba(31, 102, 168, 0.4);
     }
 
     .btn-save:active {
@@ -632,7 +632,7 @@
 
     .btn-cancel {
       flex: 1;
-      background: linear-gradient(135deg, #71717a 0%, #52525b 100%);
+      background: linear-gradient(135deg, #4a5767 0%, #4a5767 100%);
       color: white;
       padding: 15px;
       border: none;
@@ -641,7 +641,7 @@
       cursor: pointer;
       font-size: 1.05rem;
       transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-      box-shadow: 0 8px 22px rgba(113, 113, 122, 0.3);
+      box-shadow: 0 8px 22px rgba(74, 87, 103, 0.3);
       letter-spacing: 0.3px;
       position: relative;
       overflow: hidden;
@@ -667,7 +667,7 @@
 
     .btn-cancel:hover {
       transform: translateY(-3px);
-      box-shadow: 0 12px 30px rgba(113, 113, 122, 0.4);
+      box-shadow: 0 12px 30px rgba(74, 87, 103, 0.4);
     }
 
     .btn-cancel:active {
@@ -685,43 +685,43 @@
     }
 
     .message.success {
-      background: rgba(34, 197, 94, 0.18);
-      border: 1px solid rgba(34, 197, 94, 0.4);
-      color: #4ade80;
-      box-shadow: 0 6px 18px rgba(34, 197, 94, 0.2);
+      background: rgba(31, 102, 168, 0.18);
+      border: 1px solid rgba(31, 102, 168, 0.4);
+      color: #6db8ff;
+      box-shadow: 0 6px 18px rgba(31, 102, 168, 0.2);
     }
 
     .message.error {
-      background: rgba(239, 68, 68, 0.18);
-      border: 1px solid rgba(239, 68, 68, 0.4);
-      color: #fca5a5;
-      box-shadow: 0 6px 18px rgba(239, 68, 68, 0.2);
+      background: rgba(255, 98, 87, 0.18);
+      border: 1px solid rgba(255, 98, 87, 0.4);
+      color: #ff7b70;
+      box-shadow: 0 6px 18px rgba(255, 98, 87, 0.2);
     }
 
     .empty-state {
       text-align: center;
       padding: 80px 20px;
-      color: #a1a1aa;
+      color: #9aa6b6;
     }
 
     .empty-state h3 {
       font-size: 1.75rem;
       margin-bottom: 12px;
       font-weight: 800;
-      color: #d4d4d8;
+      color: #d5dce4;
     }
 
-    .status-activo { background: rgba(34, 197, 94, 0.18); color: #22c55e; border: 1px solid rgba(34, 197, 94, 0.3); font-weight: 800; }
-    .status-community { background: rgba(99, 102, 241, 0.18); color: #818cf8; border: 1px solid rgba(99, 102, 241, 0.3); font-weight: 800; }
-    .status-beta { background: rgba(251, 191, 36, 0.2); color: #fbbf24; border: 1px solid rgba(251, 191, 36, 0.35); font-weight: 800; }
-    .status-stable { background: rgba(16, 185, 129, 0.18); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.3); font-weight: 800; }
-    .status-experimental { background: rgba(236, 72, 153, 0.18); color: #f472b6; border: 1px solid rgba(236, 72, 153, 0.3); font-weight: 800; }
-    .status-premium { background: rgba(217, 119, 6, 0.18); color: #fb923c; border: 1px solid rgba(217, 119, 6, 0.3); font-weight: 800; }
-    .status-free { background: rgba(34, 197, 94, 0.16); color: #4ade80; border: 1px solid rgba(34, 197, 94, 0.28); font-weight: 800; }
-    .status-demo { background: rgba(2, 132, 199, 0.18); color: #38bdf8; border: 1px solid rgba(2, 132, 199, 0.3); font-weight: 800; }
-    .status-urgent { background: rgba(239, 68, 68, 0.18); color: #f87171; border: 1px solid rgba(239, 68, 68, 0.3); font-weight: 800; }
-    .status-archived { background: rgba(71, 85, 105, 0.18); color: #94a3b8; border: 1px solid rgba(71, 85, 105, 0.28); font-weight: 800; }
-    .status-oficial { background: rgba(34, 197, 94, 0.22); color: #10b981; border: 1px solid rgba(34, 197, 94, 0.35); font-weight: 800; }
+    .status-activo { background: rgba(31, 102, 168, 0.18); color: #1f66a8; border: 1px solid rgba(31, 102, 168, 0.3); font-weight: 800; }
+    .status-community { background: rgba(109, 184, 255, 0.18); color: #6db8ff; border: 1px solid rgba(109, 184, 255, 0.3); font-weight: 800; }
+    .status-beta { background: rgba(201, 149, 120, 0.2); color: #c99578; border: 1px solid rgba(201, 149, 120, 0.35); font-weight: 800; }
+    .status-stable { background: rgba(31, 102, 168, 0.18); color: #1f66a8; border: 1px solid rgba(31, 102, 168, 0.3); font-weight: 800; }
+    .status-experimental { background: rgba(255, 98, 87, 0.18); color: #ff7b70; border: 1px solid rgba(255, 98, 87, 0.3); font-weight: 800; }
+    .status-premium { background: rgba(138, 90, 62, 0.18); color: #c99578; border: 1px solid rgba(138, 90, 62, 0.3); font-weight: 800; }
+    .status-free { background: rgba(31, 102, 168, 0.16); color: #6db8ff; border: 1px solid rgba(31, 102, 168, 0.28); font-weight: 800; }
+    .status-demo { background: rgba(31, 102, 168, 0.18); color: #6db8ff; border: 1px solid rgba(31, 102, 168, 0.3); font-weight: 800; }
+    .status-urgent { background: rgba(255, 98, 87, 0.18); color: #ff7b70; border: 1px solid rgba(255, 98, 87, 0.3); font-weight: 800; }
+    .status-archived { background: rgba(74, 87, 103, 0.18); color: #9aa6b6; border: 1px solid rgba(74, 87, 103, 0.28); font-weight: 800; }
+    .status-oficial { background: rgba(31, 102, 168, 0.22); color: #1f66a8; border: 1px solid rgba(31, 102, 168, 0.35); font-weight: 800; }
 
     .center-link-container {
       text-align: center;
@@ -732,14 +732,14 @@
     .center-link-btn {
       display: inline-block;
       padding: 18px 48px;
-      background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+      background: linear-gradient(135deg, #6db8ff 0%, #1f66a8 100%);
       color: white;
       text-decoration: none;
       border-radius: 16px;
       font-weight: 800;
       font-size: 1.15rem;
       transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-      box-shadow: 0 10px 30px rgba(59, 130, 246, 0.35);
+      box-shadow: 0 10px 30px rgba(109, 184, 255, 0.35);
       letter-spacing: 0.3px;
       position: relative;
       overflow: hidden;
@@ -765,7 +765,7 @@
 
     .center-link-btn:hover {
       transform: translateY(-4px) scale(1.02);
-      box-shadow: 0 15px 40px rgba(59, 130, 246, 0.45);
+      box-shadow: 0 15px 40px rgba(109, 184, 255, 0.45);
     }
 
     .center-link-btn:active {
@@ -801,7 +801,7 @@
       width: 100%;
       max-height: 90vh;
       overflow-y: auto;
-      border: 1px solid rgba(250, 204, 21, 0.3);
+      border: 1px solid rgba(138, 90, 62, 0.3);
       box-shadow: 0 25px 70px rgba(0, 0, 0, 0.7),
                   inset 0 1px 0 rgba(255, 255, 255, 0.1);
     }
@@ -816,12 +816,12 @@
     }
 
     .profile-modal-content::-webkit-scrollbar-thumb {
-      background: rgba(250, 204, 21, 0.4);
+      background: rgba(138, 90, 62, 0.4);
       border-radius: 10px;
     }
 
     .profile-modal-content::-webkit-scrollbar-thumb:hover {
-      background: rgba(250, 204, 21, 0.6);
+      background: rgba(138, 90, 62, 0.6);
     }
 
     .profile-header {
@@ -830,42 +830,42 @@
       gap: 18px;
       margin-bottom: 28px;
       padding-bottom: 24px;
-      border-bottom: 2px solid rgba(250, 204, 21, 0.2);
+      border-bottom: 2px solid rgba(138, 90, 62, 0.2);
     }
 
     .profile-avatar {
       width: 68px;
       height: 68px;
-      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      background: linear-gradient(135deg, #6db8ff 0%, #4a5767 100%);
       border-radius: 50%;
       display: flex;
       align-items: center;
       justify-content: center;
       font-size: 32px;
-      box-shadow: 0 8px 25px rgba(102, 126, 234, 0.45),
+      box-shadow: 0 8px 25px rgba(109, 184, 255, 0.45),
                   inset 0 1px 0 rgba(255, 255, 255, 0.2);
     }
 
     .profile-info h2 {
-      color: #facc15;
+      color: #8a5a3e;
       margin: 0;
       font-size: 1.65rem;
       font-weight: 800;
       letter-spacing: -0.5px;
-      text-shadow: 0 2px 10px rgba(250, 204, 21, 0.3);
+      text-shadow: 0 2px 10px rgba(138, 90, 62, 0.3);
     }
 
     .profile-info p {
-      color: #a1a1aa;
+      color: #9aa6b6;
       margin: 6px 0 0 0;
       font-size: 0.95rem;
       font-weight: 500;
     }
 
     .cooldown-warning {
-      background: rgba(251, 191, 36, 0.18);
-      border: 1px solid rgba(251, 191, 36, 0.4);
-      color: #fbbf24;
+      background: rgba(201, 149, 120, 0.18);
+      border: 1px solid rgba(201, 149, 120, 0.4);
+      color: #c99578;
       padding: 14px;
       border-radius: 14px;
       margin-bottom: 22px;
@@ -873,7 +873,7 @@
       text-align: center;
       font-weight: 700;
       letter-spacing: 0.3px;
-      box-shadow: 0 4px 12px rgba(251, 191, 36, 0.2);
+      box-shadow: 0 4px 12px rgba(201, 149, 120, 0.2);
     }
 
     .logout-section {
@@ -884,7 +884,7 @@
 
     .btn-logout {
       width: 100%;
-      background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+      background: linear-gradient(135deg, #ff6257 0%, #b3261e 100%);
       color: white;
       padding: 15px;
       border: none;
@@ -892,7 +892,7 @@
       font-weight: 800;
       cursor: pointer;
       transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-      box-shadow: 0 8px 22px rgba(239, 68, 68, 0.3);
+      box-shadow: 0 8px 22px rgba(255, 98, 87, 0.3);
       text-transform: uppercase;
       letter-spacing: 1px;
       font-size: 1.05rem;
@@ -920,7 +920,7 @@
 
     .btn-logout:hover {
       transform: translateY(-3px);
-      box-shadow: 0 12px 30px rgba(239, 68, 68, 0.45);
+      box-shadow: 0 12px 30px rgba(255, 98, 87, 0.45);
     }
 
     .btn-logout:active {
@@ -1211,7 +1211,7 @@
       }
     }
   </style>
-  <link rel="stylesheet" href="../../devcenterx-theme.css?v=6">
+  <link rel="stylesheet" href="../../devcenterx-theme.css?v=9">
 </head>
 <body>
   <div class="container">

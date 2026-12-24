@@ -120,8 +120,8 @@ function addReviewStyles() {
     }
     .project-rating { display: flex; align-items: center; gap: 8px; margin: 8px 0 12px 0; flex-wrap: wrap; }
     .stars-container { display: flex; align-items: center; gap: 2px; }
-    .star-filled { color: #facc15; font-size: 1rem; }
-    .star-half { color: #facc15; font-size: 1rem; opacity: 0.6; }
+    .star-filled { color: #8a5a3e; font-size: 1rem; }
+    .star-half { color: #8a5a3e; font-size: 1rem; opacity: 0.6; }
     .star-empty { color: rgba(255,255,255,0.3); font-size: 1rem; }
     .rating-text { font-size: 0.9rem; color: rgba(255,255,255,0.7); font-weight: 500; }
     .reviews-section { margin-top: 16px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 16px; }
@@ -129,27 +129,27 @@ function addReviewStyles() {
     .review-item { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06); border-radius: 12px; padding: 16px; margin-bottom: 12px; transition: all 0.3s ease; }
     .review-item:hover { background: rgba(255,255,255,0.05); border-color: rgba(255,255,255,0.1); }
     .review-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; flex-wrap: wrap; gap: 8px; }
-    .review-user { font-weight: 600; color: #facc15; font-size: 0.95rem; }
+    .review-user { font-weight: 600; color: #8a5a3e; font-size: 0.95rem; }
     .review-date { font-size: 0.85rem; color: rgba(255,255,255,0.5); }
     .review-stars { margin: 6px 0; }
     .review-comment { color: rgba(255,255,255,0.9); line-height: 1.5; font-size: 0.95rem; word-wrap: break-word; overflow-wrap: break-word; }
     .no-reviews { text-align: center; color: rgba(255,255,255,0.5); font-style: italic; padding: 20px; }
     .review-form { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; padding: 20px; margin: 16px 0; }
-    .review-form h3 { color: #facc15; margin-bottom: 16px; font-size: 1.1rem; }
+    .review-form h3 { color: #8a5a3e; margin-bottom: 16px; font-size: 1.1rem; }
     .form-group { margin-bottom: 16px; }
     .form-group label { display: block; margin-bottom: 8px; color: rgba(255,255,255,0.8); font-weight: 500; font-size: 0.9rem; }
     .form-group input, .form-group textarea { width: 100%; padding: 12px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; color: white; font-size: 0.9rem; box-sizing: border-box; }
-    .form-group input:focus, .form-group textarea:focus { outline: none; border-color: #facc15; background: rgba(255,255,255,0.05); }
+    .form-group input:focus, .form-group textarea:focus { outline: none; border-color: #8a5a3e; background: rgba(255,255,255,0.05); }
     .form-group textarea { min-height: 80px; resize: vertical; }
     .rating-input { display: flex; gap: 4px; align-items: center; flex-wrap: wrap; }
     .star-button { background: none; border: none; font-size: 1.5rem; color: rgba(255,255,255,0.3); cursor: pointer; transition: color 0.2s; }
-    .star-button:hover, .star-button.selected { color: #facc15; }
-    .submit-btn { background: linear-gradient(135deg, #667eea, #764ba2); color: white; border: none; padding: 12px 24px; border-radius: 8px; cursor: pointer; font-weight: 600; transition: all 0.3s; width: 100%; }
-    .submit-btn:hover { transform: translateY(-1px); box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3); }
+    .star-button:hover, .star-button.selected { color: #8a5a3e; }
+    .submit-btn { background: linear-gradient(135deg, #6db8ff, #4a5767); color: white; border: none; padding: 12px 24px; border-radius: 8px; cursor: pointer; font-weight: 600; transition: all 0.3s; width: 100%; }
+    .submit-btn:hover { transform: translateY(-1px); box-shadow: 0 8px 20px rgba(109, 184, 255, 0.3); }
     .submit-btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
     .form-message { padding: 12px; border-radius: 8px; margin: 12px 0; font-size: 0.9rem; }
-    .form-message.success { background: rgba(34, 197, 94, 0.15); color: #22c55e; border: 1px solid rgba(34, 197, 94, 0.3); }
-    .form-message.error { background: rgba(239, 68, 68, 0.15); color: #ef4444; border: 1px solid rgba(239, 68, 68, 0.3); }
+    .form-message.success { background: rgba(31, 102, 168, 0.15); color: #1f66a8; border: 1px solid rgba(31, 102, 168, 0.3); }
+    .form-message.error { background: rgba(255, 98, 87, 0.15); color: #ff6257; border: 1px solid rgba(255, 98, 87, 0.3); }
     
     @media (max-width: 768px) {
       .review-form { padding: 16px; }
@@ -179,21 +179,21 @@ function addReviewStyles() {
       .reviews-title { color: #000000 !important; font-weight: 800 !important; }
       .review-item { background: rgba(0,0,0,0.08) !important; border: 3px solid rgba(0,0,0,0.4) !important; box-shadow: 0 4px 12px rgba(0,0,0,0.15) !important; }
       .review-item:hover { background: rgba(0,0,0,0.12) !important; border-color: rgba(0,0,0,0.5) !important; box-shadow: 0 6px 16px rgba(0,0,0,0.2) !important; }
-      .review-user { color: #ea580c !important; font-weight: 800 !important; }
+      .review-user { color: #b3261e !important; font-weight: 800 !important; }
       .review-date { color: rgba(0,0,0,0.75) !important; font-weight: 600 !important; }
       .review-comment { color: #000000 !important; font-weight: 600 !important; line-height: 1.7 !important; }
       .no-reviews { color: rgba(0,0,0,0.7) !important; font-weight: 600 !important; }
       .review-form { background: rgba(0,0,0,0.08) !important; border: 3px solid rgba(0,0,0,0.4) !important; box-shadow: 0 4px 12px rgba(0,0,0,0.15) !important; }
-      .review-form h3 { color: #ea580c !important; font-weight: 800 !important; }
+      .review-form h3 { color: #b3261e !important; font-weight: 800 !important; }
       .form-group label { color: #000000 !important; font-weight: 700 !important; }
       .form-group input, .form-group textarea { background: #ffffff !important; border: 3px solid rgba(0,0,0,0.45) !important; color: #000000 !important; font-weight: 600 !important; }
       .form-group input::placeholder, .form-group textarea::placeholder { color: rgba(0,0,0,0.6) !important; }
-      .form-group input:focus, .form-group textarea:focus { border-color: #ea580c !important; background: #ffffff !important; box-shadow: 0 0 0 4px rgba(234, 88, 12, 0.2) !important; }
+      .form-group input:focus, .form-group textarea:focus { border-color: #b3261e !important; background: #ffffff !important; box-shadow: 0 0 0 4px rgba(179, 38, 30, 0.2) !important; }
       .star-button { color: rgba(0,0,0,0.4) !important; }
-      .star-button:hover, .star-button.selected { color: #ea580c !important; }
+      .star-button:hover, .star-button.selected { color: #b3261e !important; }
       #ratingText { color: #000000 !important; font-weight: 700 !important; }
-      .form-message.success { background: rgba(34, 197, 94, 0.25) !important; color: #14532d !important; border: 3px solid rgba(34, 197, 94, 0.6) !important; font-weight: 700 !important; }
-      .form-message.error { background: rgba(239, 68, 68, 0.25) !important; color: #991b1b !important; border: 3px solid rgba(239, 68, 68, 0.6) !important; font-weight: 700 !important; }
+      .form-message.success { background: rgba(31, 102, 168, 0.25) !important; color: #174f84 !important; border: 3px solid rgba(31, 102, 168, 0.6) !important; font-weight: 700 !important; }
+      .form-message.error { background: rgba(255, 98, 87, 0.25) !important; color: #b3261e !important; border: 3px solid rgba(255, 98, 87, 0.6) !important; font-weight: 700 !important; }
     }
     
     html.theme-light .star-empty { color: rgba(0,0,0,0.4) !important; }
@@ -202,21 +202,21 @@ function addReviewStyles() {
     html.theme-light .reviews-title { color: #000000 !important; font-weight: 800 !important; }
     html.theme-light .review-item { background: rgba(0,0,0,0.08) !important; border: 3px solid rgba(0,0,0,0.4) !important; box-shadow: 0 4px 12px rgba(0,0,0,0.15) !important; }
     html.theme-light .review-item:hover { background: rgba(0,0,0,0.12) !important; border-color: rgba(0,0,0,0.5) !important; box-shadow: 0 6px 16px rgba(0,0,0,0.2) !important; }
-    html.theme-light .review-user { color: #ea580c !important; font-weight: 800 !important; }
+    html.theme-light .review-user { color: #b3261e !important; font-weight: 800 !important; }
     html.theme-light .review-date { color: rgba(0,0,0,0.75) !important; font-weight: 600 !important; }
     html.theme-light .review-comment { color: #000000 !important; font-weight: 600 !important; line-height: 1.7 !important; }
     html.theme-light .no-reviews { color: rgba(0,0,0,0.7) !important; font-weight: 600 !important; }
     html.theme-light .review-form { background: rgba(0,0,0,0.08) !important; border: 3px solid rgba(0,0,0,0.4) !important; box-shadow: 0 4px 12px rgba(0,0,0,0.15) !important; }
-    html.theme-light .review-form h3 { color: #ea580c !important; font-weight: 800 !important; }
+    html.theme-light .review-form h3 { color: #b3261e !important; font-weight: 800 !important; }
     html.theme-light .form-group label { color: #000000 !important; font-weight: 700 !important; }
     html.theme-light .form-group input, html.theme-light .form-group textarea { background: #ffffff !important; border: 3px solid rgba(0,0,0,0.45) !important; color: #000000 !important; font-weight: 600 !important; }
     html.theme-light .form-group input::placeholder, html.theme-light .form-group textarea::placeholder { color: rgba(0,0,0,0.6) !important; }
-    html.theme-light .form-group input:focus, html.theme-light .form-group textarea:focus { border-color: #ea580c !important; background: #ffffff !important; box-shadow: 0 0 0 4px rgba(234, 88, 12, 0.2) !important; }
+    html.theme-light .form-group input:focus, html.theme-light .form-group textarea:focus { border-color: #b3261e !important; background: #ffffff !important; box-shadow: 0 0 0 4px rgba(179, 38, 30, 0.2) !important; }
     html.theme-light .star-button { color: rgba(0,0,0,0.4) !important; }
-    html.theme-light .star-button:hover, html.theme-light .star-button.selected { color: #ea580c !important; }
+    html.theme-light .star-button:hover, html.theme-light .star-button.selected { color: #b3261e !important; }
     html.theme-light #ratingText { color: #000000 !important; font-weight: 700 !important; }
-    html.theme-light .form-message.success { background: rgba(34, 197, 94, 0.25) !important; color: #14532d !important; border: 3px solid rgba(34, 197, 94, 0.6) !important; font-weight: 700 !important; }
-    html.theme-light .form-message.error { background: rgba(239, 68, 68, 0.25) !important; color: #991b1b !important; border: 3px solid rgba(239, 68, 68, 0.6) !important; font-weight: 700 !important; }
+    html.theme-light .form-message.success { background: rgba(31, 102, 168, 0.25) !important; color: #174f84 !important; border: 3px solid rgba(31, 102, 168, 0.6) !important; font-weight: 700 !important; }
+    html.theme-light .form-message.error { background: rgba(255, 98, 87, 0.25) !important; color: #b3261e !important; border: 3px solid rgba(255, 98, 87, 0.6) !important; font-weight: 700 !important; }
   `;
   document.head.appendChild(style);
 }

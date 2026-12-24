@@ -16,7 +16,7 @@
     }
 
     :root {
-      --bg-primary: #0a0a0a;
+      --bg-primary: #0a0f16;
       --text-primary: #ffffff;
       --text-secondary: rgba(255, 255, 255, 0.7);
       --text-tertiary: rgba(255, 255, 255, 0.5);
@@ -32,13 +32,13 @@
 
     @media (prefers-color-scheme: light) {
       :root {
-        --bg-primary: #e8e8f0;
+        --bg-primary: #e5e9ee;
         --text-primary: #000000;
-        --text-secondary: #1a1a1a;
-        --text-tertiary: #2d3748;
+        --text-secondary: #111823;
+        --text-tertiary: #273140;
         --card-bg: #ffffff;
         --card-border: rgba(0, 0, 0, 0.3);
-        --card-hover-bg: #fafafa;
+        --card-hover-bg: #fbfcfe;
         --input-bg: #ffffff;
         --input-border: rgba(0, 0, 0, 0.35);
         --modal-bg: #ffffff;
@@ -54,13 +54,13 @@
     /* Tema manual - Claro (fuerza el tema claro incluso en dispositivos oscuros) */
     html.theme-light {
       color-scheme: light !important;
-      --bg-primary: #e8e8f0 !important;
+      --bg-primary: #e5e9ee !important;
       --text-primary: #000000 !important;
-      --text-secondary: #1a1a1a !important;
-      --text-tertiary: #2d3748 !important;
+      --text-secondary: #111823 !important;
+      --text-tertiary: #273140 !important;
       --card-bg: #ffffff !important;
       --card-border: rgba(0, 0, 0, 0.3) !important;
-      --card-hover-bg: #fafafa !important;
+      --card-hover-bg: #fbfcfe !important;
       --input-bg: #ffffff !important;
       --input-border: rgba(0, 0, 0, 0.35) !important;
       --modal-bg: #ffffff !important;
@@ -75,7 +75,7 @@
     /* Tema manual - Oscuro (fuerza el tema oscuro incluso en dispositivos claros) */
     html.theme-dark {
       color-scheme: dark !important;
-      --bg-primary: #0a0a0a !important;
+      --bg-primary: #0a0f16 !important;
       --text-primary: #ffffff !important;
       --text-secondary: rgba(255, 255, 255, 0.7) !important;
       --text-tertiary: rgba(255, 255, 255, 0.5) !important;
@@ -95,15 +95,15 @@
 
     /* Estilos específicos para .background con tema manual */
     html.theme-light .background {
-      background: radial-gradient(circle at 20% 80%, rgba(120, 119, 198, 0.15), transparent 50%),
-        radial-gradient(circle at 80% 20%, rgba(255, 119, 198, 0.15), transparent 50%),
-        radial-gradient(circle at 40% 40%, rgba(120, 219, 226, 0.15), transparent 50%) !important;
+      background: radial-gradient(circle at 20% 80%, rgba(154, 166, 182, 0.15), transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(255, 123, 112, 0.15), transparent 50%),
+        radial-gradient(circle at 40% 40%, rgba(109, 184, 255, 0.15), transparent 50%) !important;
     }
 
     html.theme-dark .background {
-      background: radial-gradient(circle at 20% 80%, rgba(120, 119, 198, 0.3), transparent 50%),
-        radial-gradient(circle at 80% 20%, rgba(255, 119, 198, 0.3), transparent 50%),
-        radial-gradient(circle at 40% 40%, rgba(120, 219, 226, 0.3), transparent 50%) !important;
+      background: radial-gradient(circle at 20% 80%, rgba(154, 166, 182, 0.3), transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(255, 123, 112, 0.3), transparent 50%),
+        radial-gradient(circle at 40% 40%, rgba(109, 184, 255, 0.3), transparent 50%) !important;
     }
 
     body {
@@ -122,16 +122,16 @@
       width: 100%;
       height: 100%;
       z-index: -2;
-      background: radial-gradient(circle at 20% 80%, rgba(120, 119, 198, 0.3), transparent 50%),
-        radial-gradient(circle at 80% 20%, rgba(255, 119, 198, 0.3), transparent 50%),
-        radial-gradient(circle at 40% 40%, rgba(120, 219, 226, 0.3), transparent 50%);
+      background: radial-gradient(circle at 20% 80%, rgba(154, 166, 182, 0.3), transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(255, 123, 112, 0.3), transparent 50%),
+        radial-gradient(circle at 40% 40%, rgba(109, 184, 255, 0.3), transparent 50%);
     }
     
     @media (prefers-color-scheme: light) {
       .background {
-        background: radial-gradient(circle at 20% 80%, rgba(120, 119, 198, 0.15), transparent 50%),
-          radial-gradient(circle at 80% 20%, rgba(255, 119, 198, 0.15), transparent 50%),
-          radial-gradient(circle at 40% 40%, rgba(120, 219, 226, 0.15), transparent 50%);
+        background: radial-gradient(circle at 20% 80%, rgba(154, 166, 182, 0.15), transparent 50%),
+          radial-gradient(circle at 80% 20%, rgba(255, 123, 112, 0.15), transparent 50%),
+          radial-gradient(circle at 40% 40%, rgba(109, 184, 255, 0.15), transparent 50%);
       }
     }
 
@@ -165,7 +165,7 @@
     .header h1 {
       font-size: clamp(2.5rem, 6vw, 3.5rem);
       font-weight: 800;
-      background: linear-gradient(135deg, #667eea, #764ba2, #f093fb);
+      background: linear-gradient(135deg, #6db8ff, #4a5767, #8fd0ff);
       background-size: 200% 200%;
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
@@ -202,9 +202,9 @@
     }
 
     .search-box:focus {
-      border-color: rgba(102, 126, 234, 0.5);
+      border-color: rgba(109, 184, 255, 0.5);
       background: var(--input-bg);
-      box-shadow: 0 0 30px rgba(102, 126, 234, 0.2);
+      box-shadow: 0 0 30px rgba(109, 184, 255, 0.2);
     }
 
     .search-box::placeholder {
@@ -258,7 +258,7 @@
       transform: translateY(-8px);
       background: var(--card-hover-bg);
       border-color: var(--card-border);
-      box-shadow: 0 30px 60px rgba(102, 126, 234, 0.2);
+      box-shadow: 0 30px 60px rgba(109, 184, 255, 0.2);
     }
     
     @media (prefers-color-scheme: light) {
@@ -267,7 +267,7 @@
       }
       
       .project-card:hover {
-        box-shadow: 0 20px 40px rgba(102, 126, 234, 0.25);
+        box-shadow: 0 20px 40px rgba(109, 184, 255, 0.25);
       }
       
       .project-card::before {
@@ -280,7 +280,7 @@
       
       .spinner {
         border-color: rgba(0, 0, 0, 0.15);
-        border-top-color: #10b981;
+        border-top-color: #1f66a8;
       }
     }
 
@@ -290,7 +290,7 @@
     }
     
     html.theme-light .project-card:hover {
-      box-shadow: 0 20px 40px rgba(102, 126, 234, 0.25) !important;
+      box-shadow: 0 20px 40px rgba(109, 184, 255, 0.25) !important;
     }
     
     html.theme-light .project-card::before {
@@ -303,7 +303,7 @@
     
     html.theme-light .spinner {
       border-color: rgba(0, 0, 0, 0.1) !important;
-      border-top-color: #10b981 !important;
+      border-top-color: #1f66a8 !important;
     }
 
     .project-header {
@@ -316,7 +316,7 @@
     .project-icon {
       width: 50px;
       height: 50px;
-      background: linear-gradient(135deg, #667eea, #764ba2);
+      background: linear-gradient(135deg, #6db8ff, #4a5767);
       border-radius: 12px;
       display: flex;
       align-items: center;
@@ -324,7 +324,7 @@
       color: white;
       font-weight: bold;
       font-size: 1.2rem;
-      box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+      box-shadow: 0 8px 20px rgba(109, 184, 255, 0.3);
     }
 
     .project-title {
@@ -346,7 +346,7 @@
     }
 
     .project-fav:hover {
-      color: #facc15;
+      color: #8a5a3e;
     }
 
     .loading-message {
@@ -366,7 +366,7 @@
       width: 36px;
       height: 36px;
       border: 4px solid rgba(0, 0, 0, 0.2);
-      border-top: 4px solid #4ade80;
+      border-top: 4px solid #6db8ff;
       /* verde bonito */
       border-radius: 50%;
       animation: spin 0.8s linear infinite;
@@ -393,202 +393,202 @@
 
     /* 01 - new */
     .status-new {
-      background: rgba(59, 130, 246, 0.18);
-      color: #3b82f6;
-      border: 1px solid rgba(59, 130, 246, 0.25);
+      background: rgba(109, 184, 255, 0.18);
+      color: #6db8ff;
+      border: 1px solid rgba(109, 184, 255, 0.25);
     }
 
     /* 02 - beta */
     .status-beta {
-      background: rgba(251, 191, 36, 0.18);
-      color: #fbbf24;
-      border: 1px solid rgba(251, 191, 36, 0.25);
+      background: rgba(201, 149, 120, 0.18);
+      color: #c99578;
+      border: 1px solid rgba(201, 149, 120, 0.25);
     }
 
     /* 07 - experimental */
     .status-experimental {
-      background: rgba(236, 72, 153, 0.14);
-      color: #ec4899;
-      border: 1px solid rgba(236, 72, 153, 0.2);
+      background: rgba(255, 98, 87, 0.14);
+      color: #ff6257;
+      border: 1px solid rgba(255, 98, 87, 0.2);
     }
 
     /* 08 - deprecated */
     .status-deprecated {
-      background: rgba(107, 114, 128, 0.12);
-      color: #6b7280;
-      border: 1px solid rgba(107, 114, 128, 0.18);
+      background: rgba(74, 87, 103, 0.12);
+      color: #4a5767;
+      border: 1px solid rgba(74, 87, 103, 0.18);
     }
 
     /* 09 - urgent */
     .status-urgent {
-      background: rgba(239, 68, 68, 0.14);
-      color: #ef4444;
-      border: 1px solid rgba(239, 68, 68, 0.2);
+      background: rgba(255, 98, 87, 0.14);
+      color: #ff6257;
+      border: 1px solid rgba(255, 98, 87, 0.2);
     }
 
     /* 18 - premium */
     .status-premium {
-      background: rgba(217, 119, 6, 0.14);
-      color: #d97706;
-      border: 1px solid rgba(217, 119, 6, 0.2);
+      background: rgba(138, 90, 62, 0.14);
+      color: #8a5a3e;
+      border: 1px solid rgba(138, 90, 62, 0.2);
     }
 
     /* 19 - free */
     .status-free {
-      background: rgba(34, 197, 94, 0.12);
-      color: #16a34a;
-      border: 1px solid rgba(34, 197, 94, 0.18);
+      background: rgba(31, 102, 168, 0.12);
+      color: #1f66a8;
+      border: 1px solid rgba(31, 102, 168, 0.18);
     }
 
     /* 20 - demo */
     .status-demo {
-      background: rgba(2, 132, 199, 0.14);
-      color: #0284c7;
-      border: 1px solid rgba(2, 132, 199, 0.2);
+      background: rgba(31, 102, 168, 0.14);
+      color: #1f66a8;
+      border: 1px solid rgba(31, 102, 168, 0.2);
     }
 
     /* 21 - archived */
     .status-archived {
-      background: rgba(71, 85, 105, 0.12);
-      color: #475569;
-      border: 1px solid rgba(71, 85, 105, 0.18);
+      background: rgba(74, 87, 103, 0.12);
+      color: #4a5767;
+      border: 1px solid rgba(74, 87, 103, 0.18);
     }
 
     /* 28 - stable */
     .status-stable {
-      background: rgba(16, 185, 129, 0.12);
-      color: #10b981;
-      border: 1px solid rgba(16, 185, 129, 0.18);
+      background: rgba(31, 102, 168, 0.12);
+      color: #1f66a8;
+      border: 1px solid rgba(31, 102, 168, 0.18);
     }
 
     /* 43 - community */
     .status-community {
-      background: rgba(99, 102, 241, 0.14);
-      color: #6366f1;
-      border: 1px solid rgba(99, 102, 241, 0.2);
+      background: rgba(109, 184, 255, 0.14);
+      color: #6db8ff;
+      border: 1px solid rgba(109, 184, 255, 0.2);
     }
 
 
     /* 61 - archivado */
     .status-archivado {
-      background: rgba(107, 114, 128, 0.12);
-      color: #374151;
-      border: 1px solid rgba(107, 114, 128, 0.18);
+      background: rgba(74, 87, 103, 0.12);
+      color: #273140;
+      border: 1px solid rgba(74, 87, 103, 0.18);
     }
 
 
     /* 66 - activo */
     .status-activo {
-      background: rgba(34, 197, 94, 0.15);
-      color: #047857;
-      border: 1px solid rgba(34, 197, 94, 0.22);
+      background: rgba(31, 102, 168, 0.15);
+      color: #174f84;
+      border: 1px solid rgba(31, 102, 168, 0.22);
     }
 
 
     /* 69 - publicado */
     .status-publicado {
-      background: rgba(59, 130, 246, 0.15);
-      color: #1d4ed8;
-      border: 1px solid rgba(59, 130, 246, 0.22);
+      background: rgba(109, 184, 255, 0.15);
+      color: #1f66a8;
+      border: 1px solid rgba(109, 184, 255, 0.22);
     }
     
     /* Mejorar visibilidad de badges en modo claro */
     @media (prefers-color-scheme: light) {
       .status-new {
-        background: rgba(59, 130, 246, 0.35);
-        color: #1e3a8a;
-        border: 2px solid rgba(59, 130, 246, 0.6);
+        background: rgba(109, 184, 255, 0.35);
+        color: #1f66a8;
+        border: 2px solid rgba(109, 184, 255, 0.6);
       }
 
       .status-beta {
-        background: rgba(251, 191, 36, 0.4);
-        color: #78350f;
-        border: 2px solid rgba(251, 191, 36, 0.7);
+        background: rgba(201, 149, 120, 0.4);
+        color: #8f1c16;
+        border: 2px solid rgba(201, 149, 120, 0.7);
       }
 
       .status-experimental {
-        background: rgba(236, 72, 153, 0.35);
-        color: #9f1239;
-        border: 2px solid rgba(236, 72, 153, 0.6);
+        background: rgba(255, 98, 87, 0.35);
+        color: #b3261e;
+        border: 2px solid rgba(255, 98, 87, 0.6);
       }
 
       .status-deprecated {
-        background: rgba(107, 114, 128, 0.35);
-        color: #1f2937;
-        border: 2px solid rgba(107, 114, 128, 0.6);
+        background: rgba(74, 87, 103, 0.35);
+        color: #192331;
+        border: 2px solid rgba(74, 87, 103, 0.6);
       }
 
       .status-urgent {
-        background: rgba(239, 68, 68, 0.35);
-        color: #991b1b;
-        border: 2px solid rgba(239, 68, 68, 0.6);
+        background: rgba(255, 98, 87, 0.35);
+        color: #b3261e;
+        border: 2px solid rgba(255, 98, 87, 0.6);
       }
 
       .status-premium {
-        background: rgba(217, 119, 6, 0.35);
-        color: #78350f;
-        border: 2px solid rgba(217, 119, 6, 0.6);
+        background: rgba(138, 90, 62, 0.35);
+        color: #8f1c16;
+        border: 2px solid rgba(138, 90, 62, 0.6);
       }
 
       .status-free {
-        background: rgba(34, 197, 94, 0.35);
-        color: #14532d;
-        border: 2px solid rgba(34, 197, 94, 0.6);
+        background: rgba(31, 102, 168, 0.35);
+        color: #174f84;
+        border: 2px solid rgba(31, 102, 168, 0.6);
       }
 
       .status-demo {
-        background: rgba(2, 132, 199, 0.35);
-        color: #0c4a6e;
-        border: 2px solid rgba(2, 132, 199, 0.6);
+        background: rgba(31, 102, 168, 0.35);
+        color: #174f84;
+        border: 2px solid rgba(31, 102, 168, 0.6);
       }
 
       .status-archived {
-        background: rgba(71, 85, 105, 0.35);
-        color: #0f172a;
-        border: 2px solid rgba(71, 85, 105, 0.6);
+        background: rgba(74, 87, 103, 0.35);
+        color: #111823;
+        border: 2px solid rgba(74, 87, 103, 0.6);
       }
 
       .status-stable {
-        background: rgba(16, 185, 129, 0.35);
-        color: #14532d;
-        border: 2px solid rgba(16, 185, 129, 0.6);
+        background: rgba(31, 102, 168, 0.35);
+        color: #174f84;
+        border: 2px solid rgba(31, 102, 168, 0.6);
       }
 
       .status-community {
-        background: rgba(99, 102, 241, 0.35);
-        color: #312e81;
-        border: 2px solid rgba(99, 102, 241, 0.6);
+        background: rgba(109, 184, 255, 0.35);
+        color: #1f66a8;
+        border: 2px solid rgba(109, 184, 255, 0.6);
       }
 
       .status-archivado {
-        background: rgba(107, 114, 128, 0.35);
-        color: #111827;
-        border: 2px solid rgba(107, 114, 128, 0.6);
+        background: rgba(74, 87, 103, 0.35);
+        color: #111823;
+        border: 2px solid rgba(74, 87, 103, 0.6);
       }
 
       .status-activo {
-        background: rgba(34, 197, 94, 0.4);
-        color: #052e16;
-        border: 2px solid rgba(34, 197, 94, 0.7);
+        background: rgba(31, 102, 168, 0.4);
+        color: #174f84;
+        border: 2px solid rgba(31, 102, 168, 0.7);
       }
 
       .status-publicado {
-        background: rgba(59, 130, 246, 0.4);
-        color: #1e3a8a;
-        border: 2px solid rgba(59, 130, 246, 0.7);
+        background: rgba(109, 184, 255, 0.4);
+        color: #1f66a8;
+        border: 2px solid rgba(109, 184, 255, 0.7);
       }
       
       .status-oficial {
-        background: linear-gradient(135deg, #f59e0b 0%, #d97706 50%, #b45309 100%);
+        background: linear-gradient(135deg, #8a5a3e 0%, #8a5a3e 50%, #8a5a3e 100%);
         color: #ffffff;
-        border: 3px solid #92400e;
+        border: 3px solid #b3261e;
         text-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
-        box-shadow: 0 6px 20px rgba(251, 191, 36, 0.4), 0 3px 10px rgba(0, 0, 0, 0.2);
+        box-shadow: 0 6px 20px rgba(201, 149, 120, 0.4), 0 3px 10px rgba(0, 0, 0, 0.2);
       }
       
       .status-oficial:hover {
-        background: linear-gradient(135deg, #d97706 0%, #b45309 50%, #92400e 100%);
-        box-shadow: 0 8px 25px rgba(251, 191, 36, 0.5), 0 4px 12px rgba(0, 0, 0, 0.25);
+        background: linear-gradient(135deg, #8a5a3e 0%, #8a5a3e 50%, #b3261e 100%);
+        box-shadow: 0 8px 25px rgba(201, 149, 120, 0.5), 0 4px 12px rgba(0, 0, 0, 0.25);
         text-shadow: 0 3px 6px rgba(0, 0, 0, 0.5);
       }
       
@@ -600,100 +600,100 @@
 
     /* Estilos forzados para badges en tema claro manual */
     html.theme-light .status-new {
-      background: rgba(59, 130, 246, 0.35) !important;
-      color: #1e3a8a !important;
-      border: 2px solid rgba(59, 130, 246, 0.6) !important;
+      background: rgba(109, 184, 255, 0.35) !important;
+      color: #1f66a8 !important;
+      border: 2px solid rgba(109, 184, 255, 0.6) !important;
     }
 
     html.theme-light .status-beta {
-      background: rgba(251, 191, 36, 0.4) !important;
-      color: #78350f !important;
-      border: 2px solid rgba(251, 191, 36, 0.7) !important;
+      background: rgba(201, 149, 120, 0.4) !important;
+      color: #8f1c16 !important;
+      border: 2px solid rgba(201, 149, 120, 0.7) !important;
     }
 
     html.theme-light .status-experimental {
-      background: rgba(236, 72, 153, 0.35) !important;
-      color: #9f1239 !important;
-      border: 2px solid rgba(236, 72, 153, 0.6) !important;
+      background: rgba(255, 98, 87, 0.35) !important;
+      color: #b3261e !important;
+      border: 2px solid rgba(255, 98, 87, 0.6) !important;
     }
 
     html.theme-light .status-deprecated {
-      background: rgba(107, 114, 128, 0.35) !important;
-      color: #1f2937 !important;
-      border: 2px solid rgba(107, 114, 128, 0.6) !important;
+      background: rgba(74, 87, 103, 0.35) !important;
+      color: #192331 !important;
+      border: 2px solid rgba(74, 87, 103, 0.6) !important;
     }
 
     html.theme-light .status-urgent {
-      background: rgba(239, 68, 68, 0.35) !important;
-      color: #991b1b !important;
-      border: 2px solid rgba(239, 68, 68, 0.6) !important;
+      background: rgba(255, 98, 87, 0.35) !important;
+      color: #b3261e !important;
+      border: 2px solid rgba(255, 98, 87, 0.6) !important;
     }
 
     html.theme-light .status-premium {
-      background: rgba(217, 119, 6, 0.35) !important;
-      color: #78350f !important;
-      border: 2px solid rgba(217, 119, 6, 0.6) !important;
+      background: rgba(138, 90, 62, 0.35) !important;
+      color: #8f1c16 !important;
+      border: 2px solid rgba(138, 90, 62, 0.6) !important;
     }
 
     html.theme-light .status-free {
-      background: rgba(34, 197, 94, 0.35) !important;
-      color: #14532d !important;
-      border: 2px solid rgba(34, 197, 94, 0.6) !important;
+      background: rgba(31, 102, 168, 0.35) !important;
+      color: #174f84 !important;
+      border: 2px solid rgba(31, 102, 168, 0.6) !important;
     }
 
     html.theme-light .status-demo {
-      background: rgba(2, 132, 199, 0.35) !important;
-      color: #0c4a6e !important;
-      border: 2px solid rgba(2, 132, 199, 0.6) !important;
+      background: rgba(31, 102, 168, 0.35) !important;
+      color: #174f84 !important;
+      border: 2px solid rgba(31, 102, 168, 0.6) !important;
     }
 
     html.theme-light .status-archived {
-      background: rgba(71, 85, 105, 0.35) !important;
-      color: #0f172a !important;
-      border: 2px solid rgba(71, 85, 105, 0.6) !important;
+      background: rgba(74, 87, 103, 0.35) !important;
+      color: #111823 !important;
+      border: 2px solid rgba(74, 87, 103, 0.6) !important;
     }
 
     html.theme-light .status-stable {
-      background: rgba(16, 185, 129, 0.35) !important;
-      color: #14532d !important;
-      border: 2px solid rgba(16, 185, 129, 0.6) !important;
+      background: rgba(31, 102, 168, 0.35) !important;
+      color: #174f84 !important;
+      border: 2px solid rgba(31, 102, 168, 0.6) !important;
     }
 
     html.theme-light .status-community {
-      background: rgba(99, 102, 241, 0.35) !important;
-      color: #312e81 !important;
-      border: 2px solid rgba(99, 102, 241, 0.6) !important;
+      background: rgba(109, 184, 255, 0.35) !important;
+      color: #1f66a8 !important;
+      border: 2px solid rgba(109, 184, 255, 0.6) !important;
     }
 
     html.theme-light .status-archivado {
-      background: rgba(107, 114, 128, 0.35) !important;
-      color: #111827 !important;
-      border: 2px solid rgba(107, 114, 128, 0.6) !important;
+      background: rgba(74, 87, 103, 0.35) !important;
+      color: #111823 !important;
+      border: 2px solid rgba(74, 87, 103, 0.6) !important;
     }
 
     html.theme-light .status-activo {
-      background: rgba(34, 197, 94, 0.4) !important;
-      color: #052e16 !important;
-      border: 2px solid rgba(34, 197, 94, 0.7) !important;
+      background: rgba(31, 102, 168, 0.4) !important;
+      color: #174f84 !important;
+      border: 2px solid rgba(31, 102, 168, 0.7) !important;
     }
 
     html.theme-light .status-publicado {
-      background: rgba(59, 130, 246, 0.4) !important;
-      color: #1e3a8a !important;
-      border: 2px solid rgba(59, 130, 246, 0.7) !important;
+      background: rgba(109, 184, 255, 0.4) !important;
+      color: #1f66a8 !important;
+      border: 2px solid rgba(109, 184, 255, 0.7) !important;
     }
     
     html.theme-light .status-oficial {
-      background: linear-gradient(135deg, #f59e0b 0%, #d97706 50%, #b45309 100%) !important;
+      background: linear-gradient(135deg, #8a5a3e 0%, #8a5a3e 50%, #8a5a3e 100%) !important;
       color: #ffffff !important;
-      border: 3px solid #92400e !important;
+      border: 3px solid #b3261e !important;
       text-shadow: 0 2px 4px rgba(0, 0, 0, 0.4) !important;
-      box-shadow: 0 6px 20px rgba(251, 191, 36, 0.4), 0 3px 10px rgba(0, 0, 0, 0.2) !important;
+      box-shadow: 0 6px 20px rgba(201, 149, 120, 0.4), 0 3px 10px rgba(0, 0, 0, 0.2) !important;
     }
     
     html.theme-light .status-oficial:hover {
-      background: linear-gradient(135deg, #d97706 0%, #b45309 50%, #92400e 100%) !important;
-      box-shadow: 0 8px 25px rgba(251, 191, 36, 0.5), 0 4px 12px rgba(0, 0, 0, 0.25) !important;
+      background: linear-gradient(135deg, #8a5a3e 0%, #8a5a3e 50%, #b3261e 100%) !important;
+      box-shadow: 0 8px 25px rgba(201, 149, 120, 0.5), 0 4px 12px rgba(0, 0, 0, 0.25) !important;
       text-shadow: 0 3px 6px rgba(0, 0, 0, 0.5) !important;
     }
 
@@ -703,16 +703,16 @@
 
     /* 101 - oficial (Diseño Épico) */
     .status-oficial {
-      background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 50%, #d97706 100%);
+      background: linear-gradient(135deg, #c99578 0%, #8a5a3e 50%, #8a5a3e 100%);
       color: #ffffff;
-      border: 2px solid #b45309;
+      border: 2px solid #8a5a3e;
       border-radius: 14px;
       padding: 12px 20px;
       font-weight: 900;
       font-family: 'Inter', 'Segoe UI', sans-serif;
       text-transform: uppercase;
       letter-spacing: 1.5px;
-      box-shadow: 0 6px 20px rgba(251, 191, 36, 0.5), 0 3px 10px rgba(217, 119, 6, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+      box-shadow: 0 6px 20px rgba(201, 149, 120, 0.5), 0 3px 10px rgba(138, 90, 62, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.3);
       text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3), 0 1px 2px rgba(0, 0, 0, 0.2);
       transition: all 0.3s ease-in-out;
       cursor: pointer;
@@ -736,8 +736,8 @@
     }
 
     .status-oficial:hover {
-      background: linear-gradient(135deg, #f59e0b 0%, #d97706 50%, #b45309 100%);
-      box-shadow: 0 8px 25px rgba(251, 191, 36, 0.6), 0 4px 12px rgba(217, 119, 6, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+      background: linear-gradient(135deg, #8a5a3e 0%, #8a5a3e 50%, #8a5a3e 100%);
+      box-shadow: 0 8px 25px rgba(201, 149, 120, 0.6), 0 4px 12px rgba(138, 90, 62, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.4);
       transform: translateY(-2px) scale(1.03);
       text-shadow: 0 3px 6px rgba(0, 0, 0, 0.4), 0 2px 3px rgba(0, 0, 0, 0.3);
     }
@@ -747,7 +747,7 @@
       align-items: center;
       gap: 10px;
       padding: 14px 24px;
-      background: linear-gradient(135deg, #667eea, #764ba2);
+      background: linear-gradient(135deg, #6db8ff, #4a5767);
       color: white;
       text-decoration: none;
       border-radius: 12px;
@@ -758,7 +758,7 @@
 
     .project-link:hover {
       transform: scale(1.05);
-      box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+      box-shadow: 0 10px 30px rgba(109, 184, 255, 0.4);
     }
 
     .modal {
@@ -819,7 +819,7 @@
 
     .form-group input:focus,
     .form-group textarea:focus {
-      border-color: rgba(102, 126, 234, 0.5);
+      border-color: rgba(109, 184, 255, 0.5);
       background: var(--input-bg);
     }
 
@@ -845,7 +845,7 @@
     }
 
     .btn-primary {
-      background: linear-gradient(135deg, #667eea, #764ba2);
+      background: linear-gradient(135deg, #6db8ff, #4a5767);
       color: white;
     }
 
@@ -1259,13 +1259,13 @@
 
     .theme-option:hover {
       transform: translateY(-5px);
-      border-color: rgba(102, 126, 234, 0.5);
-      box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+      border-color: rgba(109, 184, 255, 0.5);
+      box-shadow: 0 10px 30px rgba(109, 184, 255, 0.3);
     }
 
     .theme-option.active {
-      border-color: #667eea;
-      background: linear-gradient(135deg, rgba(102, 126, 234, 0.2), rgba(118, 75, 162, 0.2));
+      border-color: #6db8ff;
+      background: linear-gradient(135deg, rgba(109, 184, 255, 0.2), rgba(74, 87, 103, 0.2));
     }
 
     .theme-option-icon {
@@ -1321,40 +1321,40 @@
         box-shadow: none;
       }
       10% {
-        border-color: #0066ff;
+        border-color: #1f66a8;
         box-shadow: 
-          inset 0 0 50px rgba(0, 102, 255, 0.5),
-          0 0 50px rgba(0, 102, 255, 0.8);
+          inset 0 0 50px rgba(31, 102, 168, 0.5),
+          0 0 50px rgba(31, 102, 168, 0.8);
       }
       25% {
-        border-color: #00ff00;
+        border-color: #1f66a8;
         box-shadow: 
-          inset 0 0 50px rgba(0, 255, 0, 0.5),
-          0 0 50px rgba(0, 255, 0, 0.8);
+          inset 0 0 50px rgba(31, 102, 168, 0.5),
+          0 0 50px rgba(31, 102, 168, 0.8);
       }
       40% {
-        border-color: #0066ff;
+        border-color: #1f66a8;
         box-shadow: 
-          inset 0 0 60px rgba(0, 102, 255, 0.6),
-          0 0 60px rgba(0, 102, 255, 0.9);
+          inset 0 0 60px rgba(31, 102, 168, 0.6),
+          0 0 60px rgba(31, 102, 168, 0.9);
       }
       55% {
-        border-color: #00ff00;
+        border-color: #1f66a8;
         box-shadow: 
-          inset 0 0 60px rgba(0, 255, 0, 0.6),
-          0 0 60px rgba(0, 255, 0, 0.9);
+          inset 0 0 60px rgba(31, 102, 168, 0.6),
+          0 0 60px rgba(31, 102, 168, 0.9);
       }
       70% {
-        border-color: #0066ff;
+        border-color: #1f66a8;
         box-shadow: 
-          inset 0 0 50px rgba(0, 102, 255, 0.5),
-          0 0 50px rgba(0, 102, 255, 0.8);
+          inset 0 0 50px rgba(31, 102, 168, 0.5),
+          0 0 50px rgba(31, 102, 168, 0.8);
       }
       85% {
-        border-color: #00ff00;
+        border-color: #1f66a8;
         box-shadow: 
-          inset 0 0 40px rgba(0, 255, 0, 0.4),
-          0 0 40px rgba(0, 255, 0, 0.7);
+          inset 0 0 40px rgba(31, 102, 168, 0.4),
+          0 0 40px rgba(31, 102, 168, 0.7);
       }
       100% {
         border-color: transparent;
@@ -1370,35 +1370,35 @@
         transform: scale(1);
       }
       20% {
-        color: #ffd700;
+        color: #8a5a3e;
         text-shadow: 
-          0 0 20px rgba(255, 215, 0, 0.8),
-          0 0 40px rgba(255, 215, 0, 0.6),
-          0 0 60px rgba(255, 215, 0, 0.4);
+          0 0 20px rgba(138, 90, 62, 0.8),
+          0 0 40px rgba(138, 90, 62, 0.6),
+          0 0 60px rgba(138, 90, 62, 0.4);
         transform: scale(1.15);
       }
       40% {
-        color: #ffed4e;
+        color: #c99578;
         text-shadow: 
-          0 0 30px rgba(255, 215, 0, 1),
-          0 0 50px rgba(255, 215, 0, 0.8),
-          0 0 70px rgba(255, 215, 0, 0.6),
-          0 0 90px rgba(255, 215, 0, 0.4);
+          0 0 30px rgba(138, 90, 62, 1),
+          0 0 50px rgba(138, 90, 62, 0.8),
+          0 0 70px rgba(138, 90, 62, 0.6),
+          0 0 90px rgba(138, 90, 62, 0.4);
         transform: scale(1.2);
       }
       60% {
-        color: #ffd700;
+        color: #8a5a3e;
         text-shadow: 
-          0 0 30px rgba(255, 215, 0, 1),
-          0 0 50px rgba(255, 215, 0, 0.8),
-          0 0 70px rgba(255, 215, 0, 0.6);
+          0 0 30px rgba(138, 90, 62, 1),
+          0 0 50px rgba(138, 90, 62, 0.8),
+          0 0 70px rgba(138, 90, 62, 0.6);
         transform: scale(1.18);
       }
       80% {
-        color: #ffed4e;
+        color: #c99578;
         text-shadow: 
-          0 0 20px rgba(255, 215, 0, 0.8),
-          0 0 40px rgba(255, 215, 0, 0.6);
+          0 0 20px rgba(138, 90, 62, 0.8),
+          0 0 40px rgba(138, 90, 62, 0.6);
         transform: scale(1.1);
       }
       100% {
@@ -1413,7 +1413,7 @@
     }
 
   </style>
-  <link rel="stylesheet" href="devcenterx-theme.css?v=6">
+  <link rel="stylesheet" href="devcenterx-theme.css?v=9">
 </head>
 
 <body>
@@ -1536,7 +1536,7 @@
             <span id="panelTitleText">Nombre del Proyecto</span>
             <button id="panelFavBtn" title="Añadir a Favoritos"
               style="background:none;border:none;cursor:pointer;padding:0;">
-              <span id="panelFavIcon" style="font-size:1.5rem;color:#facc15;">&#9734;</span>
+              <span id="panelFavIcon" style="font-size:1.5rem;color:#8a5a3e;">&#9734;</span>
             </button>
           </h2>
           <div class="panel-meta">
@@ -1682,10 +1682,10 @@
   <!-- Se elimina el segundo panel y el script duplicado de favoritos/panel -->
   <style>
     :root {
-      --panel-bg: rgba(6, 6, 10, 0.86);
+      --panel-bg: rgba(10, 15, 22, 0.86);
       --card-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.02));
-      --accent: linear-gradient(90deg, #667eea, #764ba2);
-      --accent-2: linear-gradient(90deg, #22c55e, #16a34a);
+      --accent: linear-gradient(90deg, #6db8ff, #4a5767);
+      --accent-2: linear-gradient(90deg, #1f66a8, #1f66a8);
       --glass: rgba(255, 255, 255, 0.04);
       --radius: 18px;
     }
@@ -1739,7 +1739,7 @@
       border: 1px solid rgba(255, 255, 255, 0.06);
       border-radius: var(--radius);
       padding: 26px;
-      box-shadow: 0 30px 80px rgba(2, 6, 23, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.02);
+      box-shadow: 0 30px 80px rgba(10, 15, 22, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.02);
       display: flex;
       flex-direction: column;
       gap: 18px;
@@ -1768,10 +1768,10 @@
       justify-content: center;
       font-weight: 800;
       font-size: 1.15rem;
-      background: linear-gradient(135deg, rgba(250, 204, 21, 0.14), rgba(250, 204, 21, 0.06));
-      color: #facc15;
-      border: 1px solid rgba(250, 204, 21, 0.12);
-      box-shadow: 0 8px 32px rgba(250, 204, 21, 0.06);
+      background: linear-gradient(135deg, rgba(138, 90, 62, 0.14), rgba(138, 90, 62, 0.06));
+      color: #8a5a3e;
+      border: 1px solid rgba(138, 90, 62, 0.12);
+      box-shadow: 0 8px 32px rgba(138, 90, 62, 0.06);
       flex-shrink: 0;
     }
 
@@ -1811,7 +1811,7 @@
       border-radius: 16px;
       background: var(--accent);
       color: #fff;
-      box-shadow: 0 10px 30px rgba(102, 126, 234, 0.18);
+      box-shadow: 0 10px 30px rgba(109, 184, 255, 0.18);
       transition: transform .16s ease, box-shadow .16s ease;
     }
 
@@ -1820,7 +1820,7 @@
     }
 
     .btn-visit:focus {
-      box-shadow: 0 12px 36px rgba(102, 126, 234, 0.28);
+      box-shadow: 0 12px 36px rgba(109, 184, 255, 0.28);
     }
 
     .panel-body {
@@ -1860,7 +1860,7 @@
       width: 100%;
       margin-top: 18px;
       padding: 14px 24px;
-      background: linear-gradient(45deg, #667eea, #764ba2);
+      background: linear-gradient(45deg, #6db8ff, #4a5767);
       border: none;
       border-radius: 12px;
       color: #fff;
@@ -1868,13 +1868,13 @@
       font-size: 1rem;
       cursor: pointer;
       transition: all 0.25s ease;
-      box-shadow: 0 6px 18px rgba(102, 126, 234, 0.25);
+      box-shadow: 0 6px 18px rgba(109, 184, 255, 0.25);
       text-align: center;
     }
 
     .panel-edit-btn:hover {
       transform: translateY(-2px);
-      box-shadow: 0 8px 24px rgba(102, 126, 234, 0.35);
+      box-shadow: 0 8px 24px rgba(109, 184, 255, 0.35);
     }
 
     .panel-edit-btn:active {
@@ -1948,9 +1948,9 @@
         top: 8px;
         right: 8px;
         padding: 8px;
-        background: rgba(239, 68, 68, 0.25);
-        border: 1px solid rgba(239, 68, 68, 0.45);
-        color: #ef4444;
+        background: rgba(255, 98, 87, 0.25);
+        border: 1px solid rgba(255, 98, 87, 0.45);
+        color: #ff6257;
         font-weight: 900;
         z-index: 3000;
       }
@@ -1999,11 +1999,11 @@
       }
 
       .panel-meta {
-        color: #2d3748;
+        color: #273140;
       }
 
       .panel-description {
-        color: #111827;
+        color: #111823;
       }
 
       .panel-divider {
@@ -2012,7 +2012,7 @@
 
       .tag-chip {
         background: rgba(0, 0, 0, 0.12);
-        color: #111827;
+        color: #111823;
         border-color: rgba(0, 0, 0, 0.25);
         box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
       }
@@ -2037,15 +2037,15 @@
     }
 
     html.theme-light .panel-title h2 {
-      color: #1a1a2e !important;
+      color: #192331 !important;
     }
 
     html.theme-light .panel-meta {
-      color: #4a5568 !important;
+      color: #4a5767 !important;
     }
 
     html.theme-light .panel-description {
-      color: #1f2937 !important;
+      color: #192331 !important;
     }
 
     html.theme-light .panel-divider {
@@ -2054,7 +2054,7 @@
 
     html.theme-light .tag-chip {
       background: rgba(0, 0, 0, 0.08) !important;
-      color: #1f2937 !important;
+      color: #192331 !important;
       border-color: rgba(0, 0, 0, 0.15) !important;
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
     }
@@ -2072,11 +2072,11 @@
     }
 
     html.theme-light .panel-meta {
-      color: #2d3748 !important;
+      color: #273140 !important;
     }
 
     html.theme-light .panel-description {
-      color: #111827 !important;
+      color: #111823 !important;
     }
 
     html.theme-light .panel-card {
@@ -2085,7 +2085,7 @@
 
     html.theme-light .tag-chip {
       background: rgba(0, 0, 0, 0.12) !important;
-      color: #111827 !important;
+      color: #111823 !important;
       border-color: rgba(0, 0, 0, 0.25) !important;
     }
 
@@ -2108,7 +2108,7 @@
 
       .form-group input::placeholder,
       .form-group textarea::placeholder {
-        color: #4b5563;
+        color: #4a5767;
       }
 
       .project-title h3 {
@@ -2121,7 +2121,7 @@
       }
 
       .project-description {
-        color: #111827;
+        color: #111823;
       }
     }
 
@@ -2139,7 +2139,7 @@
 
     html.theme-light .form-group input::placeholder,
     html.theme-light .form-group textarea::placeholder {
-      color: #4b5563 !important;
+      color: #4a5767 !important;
     }
 
     html.theme-light .project-title h3 {
@@ -2152,7 +2152,7 @@
     }
 
     html.theme-light .project-description {
-      color: #111827 !important;
+      color: #111823 !important;
     }
 
     html.theme-light .search-box {
@@ -2161,19 +2161,19 @@
     }
 
     html.theme-light .search-box::placeholder {
-      color: #4b5563 !important;
+      color: #4a5767 !important;
     }
 
     html.theme-light .header p {
-      color: #1a1a1a !important;
+      color: #111823 !important;
     }
 
     html.theme-light .project-rating {
-      color: #1f2937 !important;
+      color: #192331 !important;
     }
 
     html.theme-light .project-meta {
-      color: #111827 !important;
+      color: #111823 !important;
     }
 
     html.theme-light .btn {
@@ -2193,15 +2193,15 @@
     /* Estilos para modo claro en media query */
     @media (prefers-color-scheme: light) {
       .header p {
-        color: #1a1a1a;
+        color: #111823;
       }
 
       .project-rating {
-        color: #1f2937;
+        color: #192331;
       }
 
       .project-meta {
-        color: #111827;
+        color: #111823;
       }
 
       .btn {

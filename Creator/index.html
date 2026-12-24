@@ -21,7 +21,7 @@
         
         body {
             font-family: 'Inter', sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #6db8ff 0%, #4a5767 100%);
             min-height: 100vh;
             display: flex;
             align-items: center;
@@ -66,18 +66,18 @@
         .form-input {
             width: 100%;
             padding: 1rem;
-            border: 2px solid #e1e5e9;
+            border: 2px solid #e5e9ee;
             border-radius: 12px;
             font-size: 1rem;
             transition: all 0.3s ease;
-            background: #fafafa;
+            background: #fbfcfe;
         }
         
         .form-input:focus {
             outline: none;
-            border-color: #667eea;
+            border-color: #6db8ff;
             background: white;
-            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+            box-shadow: 0 0 0 3px rgba(109, 184, 255, 0.1);
         }
         
         .btn {
@@ -89,14 +89,14 @@
             font-size: 1rem;
             cursor: pointer;
             transition: all 0.3s ease;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #6db8ff 0%, #4a5767 100%);
             color: white;
-            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+            box-shadow: 0 4px 15px rgba(109, 184, 255, 0.3);
         }
         
         .btn:hover {
             transform: translateY(-2px);
-            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+            box-shadow: 0 8px 25px rgba(109, 184, 255, 0.4);
         }
         
         .btn:disabled {
@@ -113,7 +113,7 @@
         }
         
         .switch-form a {
-            color: #667eea;
+            color: #6db8ff;
             text-decoration: none;
             font-weight: 600;
             cursor: pointer;
@@ -124,22 +124,22 @@
         }
         
         .error-message {
-            background: #fef2f2;
-            color: #dc2626;
+            background: #fbfcfe;
+            color: #b3261e;
             padding: 1rem;
             border-radius: 8px;
             margin-bottom: 1rem;
-            border: 1px solid #fecaca;
+            border: 1px solid #e5e9ee;
             text-align: center;
         }
         
         .success-message {
-            background: #f0fdf4;
-            color: #16a34a;
+            background: #fbfcfe;
+            color: #1f66a8;
             padding: 1rem;
             border-radius: 8px;
             margin-bottom: 1rem;
-            border: 1px solid #bbf7d0;
+            border: 1px solid #d5dce4;
             text-align: center;
         }
 
@@ -169,15 +169,15 @@
         }
 
         .toast-success {
-            background: rgba(240, 253, 244, 0.95);
-            color: #16a34a;
-            border-color: #16a34a;
+            background: rgba(251, 252, 254, 0.95);
+            color: #1f66a8;
+            border-color: #1f66a8;
         }
 
         .toast-error {
-            background: rgba(254, 242, 242, 0.95);
-            color: #dc2626;
-            border-color: #dc2626;
+            background: rgba(251, 252, 254, 0.95);
+            color: #b3261e;
+            border-color: #b3261e;
         }
 
         .toast-close {
@@ -293,38 +293,38 @@
         /* Dark mode */
         @media (prefers-color-scheme: dark) {
             body {
-                background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+                background: linear-gradient(135deg, #192331 0%, #192331 100%);
             }
             
             .login-container {
-                background: rgba(26, 26, 46, 0.95);
+                background: rgba(25, 35, 49, 0.95);
                 border: 1px solid rgba(255, 255, 255, 0.1);
             }
             
             .title {
-                color: #f1f5f9;
+                color: #fbfcfe;
             }
             
             .form-label {
-                color: #cbd5e1;
+                color: #d5dce4;
             }
             
             .form-input {
-                background: #334155;
-                border-color: #475569;
-                color: #f1f5f9;
+                background: #273140;
+                border-color: #4a5767;
+                color: #fbfcfe;
             }
             
             .form-input:focus {
-                background: #1e293b;
+                background: #192331;
             }
             
             .switch-form {
-                color: #94a3b8;
+                color: #9aa6b6;
             }
         }
     </style>
-  <link rel="stylesheet" href="../devcenterx-theme.css?v=6">
+  <link rel="stylesheet" href="../devcenterx-theme.css?v=9">
 </head>
 <body>
     <!-- Login Container -->

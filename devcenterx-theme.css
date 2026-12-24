@@ -314,3 +314,231 @@ body.page-border-animation::before { animation: none !important; }
   background: var(--dcx-accent-hover) !important;
   border-color: var(--dcx-accent-hover) !important;
 }
+
+
+/* DevCenterX theme 2026 v3: rojo (acción), azul (marca/info), naranja-cobre (acento cálido). */
+:root, html[data-theme="light"], html.theme-light, body.theme-light {
+  --dcx-red: #b3261e;
+  --dcx-red-hover: #8f1c16;
+  --dcx-on-red: #ffffff;
+  --dcx-blue: #1f66a8;
+  --dcx-blue-hover: #174f84;
+  --dcx-blue-ink: #1f66a8;
+  --dcx-blue-line: color-mix(in srgb, #1f66a8 62%, transparent);
+  --dcx-blue-soft: rgba(31, 102, 168, 0.10);
+  --dcx-copper: #c99578;
+  --dcx-copper-deep: #8a5a3e;
+  --dcx-copper-ink: #8a5a3e;
+  --dcx-copper-line: color-mix(in srgb, #8a5a3e 65%, transparent);
+  --dcx-copper-soft: color-mix(in srgb, #8a5a3e 14%, transparent);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --dcx-red: #ff6257;
+    --dcx-red-hover: #ff7b70;
+    --dcx-on-red: #0a0f16;
+    --dcx-blue: #6db8ff;
+    --dcx-blue-hover: #8fd0ff;
+    --dcx-blue-ink: #6db8ff;
+    --dcx-blue-line: color-mix(in srgb, #6db8ff 60%, transparent);
+    --dcx-blue-soft: rgba(109, 184, 255, 0.12);
+    --dcx-copper-ink: #c99578;
+    --dcx-copper-line: color-mix(in srgb, #c99578 65%, transparent);
+    --dcx-copper-soft: rgba(201, 149, 120, 0.14);
+  }
+}
+:root[data-theme="dark"], html.theme-dark, body.theme-dark {
+  --dcx-red: #ff6257;
+  --dcx-red-hover: #ff7b70;
+  --dcx-on-red: #0a0f16;
+  --dcx-blue: #6db8ff;
+  --dcx-blue-hover: #8fd0ff;
+  --dcx-blue-ink: #6db8ff;
+  --dcx-blue-line: color-mix(in srgb, #6db8ff 60%, transparent);
+  --dcx-blue-soft: rgba(109, 184, 255, 0.12);
+  --dcx-copper-ink: #c99578;
+  --dcx-copper-line: color-mix(in srgb, #c99578 65%, transparent);
+  --dcx-copper-soft: rgba(201, 149, 120, 0.14);
+}
+/* Sin degradados de texto ni fondos glass; tipografía y superficies limpias */
+.gradient-text, .nav-title, .shimmer, [class*="gradient-text"], .header h1, .hero-title, .hero h1 {
+  background-image: none !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+  -webkit-text-fill-color: currentColor !important;
+}
+body h1, body h2, body h3.section-title, body .section-title, body .hero-title, body .splash-title,
+body .page-title, body .header-title-text, body .section-header h2, body .panel-title h2,
+body .header h1, body .preview-section-title, body .section-label, body .settings-section-title,
+body .toolbar-title, body .subtitle-header, body .wizard-step-title {
+  color: var(--dcx-text, var(--text, #e9eef5)) !important;
+  text-decoration: underline !important;
+  text-decoration-color: var(--dcx-copper-ink) !important;
+  text-decoration-thickness: 3px !important;
+  text-underline-offset: 8px !important;
+  text-decoration-skip-ink: none !important;
+}
+/* Marca y logo: azul */
+img.nav-logo, img.footer-logo, img.contact-logo-img, img.splash-logo, .contact-central-logo, .logo-pulse,
+.onboarding-logo-box, .onboarding-logo-ring, .logo-icon, .brand-icon, .brand svg, .header-brand-container svg,
+a.logo, .brand-mark, .brand-logo {
+  border: 2px solid var(--dcx-blue-ink) !important;
+  background-color: var(--dcx-blue-soft) !important;
+  color: var(--dcx-blue-ink) !important;
+  border-radius: 14px !important;
+  padding: 4px !important;
+  box-shadow: none !important;
+  background-image: none !important;
+}
+.nav-title, .brand-name, .brand-title, .onboarding-brand-title, .logo h1, a.logo, .logo .header-title,
+.header-brand-container .header-title-text, .header-brand-container, .brand {
+  color: var(--dcx-blue-ink) !important;
+  background-image: none !important;
+  -webkit-text-fill-color: currentColor !important;
+  text-decoration: none !important;
+}
+/* Enlaces informativos: azul */
+a:not(.btn):not([class*="btn"]):not([class*="button"]):not(.nav-brand):not(.logo):not(.project-link):not(.btn-visit):not(.create-website-btn):not(.nav-btn):not(.brand) {
+  color: var(--dcx-blue-ink) !important;
+}
+a:not(.btn):not([class*="btn"]):not([class*="button"]):not(.nav-brand):not(.logo):not(.project-link):not(.btn-visit):not(.create-website-btn):not(.nav-btn):not(.brand):hover {
+  color: var(--dcx-blue-hover) !important;
+}
+/* Selección / navegación activa: azul */
+.nav-btn.active, .nav-link.active, .sidebar .nav-btn.active, .sb-nav button.active, .sb-nav a.active, .sb-nav .active,
+.option-btn.active, .tab-btn.active, .layout-btn.active, .slide-thumbnail.active {
+  background-color: var(--dcx-blue-soft) !important;
+  background-image: none !important;
+  border-color: var(--dcx-blue-ink) !important;
+  color: var(--dcx-blue-ink) !important;
+  box-shadow: none !important;
+}
+/* Acción principal: rojo */
+.btn-primary, .primary, .btn.btn-primary, body .btn.btn-primary, .continue-btn, .project-link, .btn-visit,
+.create-website-btn, .btn-ai, .btn-download, .btn-save, .header-save-btn, .save-btn, .send-btn, .new-doc-btn,
+.new-chat-btn, .aviso-btn, .ai-creator-btn, .btn-wa, .fullscreen-btn, .btn-add-slide,
+.accept-save-btn, .accept-changes-btn, button[type="submit"] {
+  background: var(--dcx-red) !important;
+  background-image: none !important;
+  border-color: var(--dcx-red) !important;
+  color: var(--dcx-on-red) !important;
+  box-shadow: none !important;
+}
+.btn-primary:hover, .primary:hover, .btn.btn-primary:hover, .continue-btn:hover, .project-link:hover, .btn-visit:hover,
+.create-website-btn:hover, .btn-ai:hover, .btn-download:hover, .btn-save:hover, .header-save-btn:hover, .save-btn:hover,
+.send-btn:hover, .new-doc-btn:hover, .new-chat-btn:hover, .aviso-btn:hover, .ai-creator-btn:hover, .btn-wa:hover,
+.fullscreen-btn:hover, .btn-add-slide:hover, .accept-save-btn:hover, .accept-changes-btn:hover, button[type="submit"]:hover {
+  background: var(--dcx-red-hover) !important;
+  border-color: var(--dcx-red-hover) !important;
+}
+/* Foco: rojo */
+body a:focus-visible, body button:focus-visible, body input:focus-visible, body select:focus-visible,
+body textarea:focus-visible, body [tabindex]:focus-visible {
+  outline: 2px solid var(--dcx-red) !important;
+  outline-offset: 2px !important;
+}
+/* Campos: borde azul al enfocar */
+input:focus, select:focus, textarea:focus, .search-box:focus {
+  border-color: var(--dcx-blue-ink) !important;
+  box-shadow: 0 0 0 2px var(--dcx-blue-soft) !important;
+  outline: none !important;
+}
+/* Tarjetas: borde superior naranja/cobre, sin sombras pesadas */
+.card, .panel, .panel-card, .project-card, .review-card, .tool-card, .balance-card, .stat-card,
+.dashboard-panel, .overlay-card, .settings-section, .form-section, .upload-section, .reviews-section,
+.ai-panel, .instructions-panel, .summary-box, .change-request-card, .save-request-card, .editor-section,
+.doc-item, .chat-item, .history-item-container, .onboarding-card-action, .onboarding-card-import,
+.onboarding-card-create, .wallet-credentials-panel, .wallet-credential-item, .manual-section, .toolx-card,
+.large-card, .detail-card-metric, .stat-item, .promoted-section, .device-card, .settings-row, .key-panel,
+.tab-panel, .ai-section, .design-section, .download-section, .projects-panel, .project-item {
+  border: 1px solid var(--dcx-line, var(--border, rgba(148,163,184,.25))) !important;
+  border-top: 3px solid var(--dcx-copper-ink) !important;
+  border-radius: 16px !important;
+  box-shadow: none !important;
+  background-image: none !important;
+}
+.card:hover, .panel:hover, .panel-card:hover, .project-card:hover, .review-card:hover, .tool-card:hover,
+.stat-card:hover, .dashboard-panel:hover, .overlay-card:hover, .onboarding-card-action:hover,
+.onboarding-card-import:hover, .onboarding-card-create:hover, .wallet-credential-item:hover,
+.toolx-card:hover, .chat-item:hover, .doc-item:hover, .device-card:hover {
+  border-color: var(--dcx-copper-ink) !important;
+  border-top-color: var(--dcx-copper-ink) !important;
+  box-shadow: none !important;
+}
+/* Tarjetas de información / selección: acento azul a la izquierda */
+.ai-panel, .instructions-panel, .summary-box, .upload-section, .change-request-card, .save-request-card,
+.preview-section, .wallet-credentials-panel, .onboarding-card-action, .onboarding-card-import, .onboarding-card-create,
+.form-section {
+  border-left: 3px solid var(--dcx-blue-ink) !important;
+  background-color: var(--dcx-blue-soft) !important;
+}
+/* Iconos informativos: azul */
+.shop-compact-icon, .node-icon, .skill-icon, .project-icon, .panel-initials, .theme-option-icon, .row-icon,
+.tool-card-icon, .toolx-card-icon, .toolx-settings-icon, .toolx-featured-icon, .search-icon, .section-icon,
+.upload-icon, .welcome-icon, .label-icon, .layout-icon, .option-icon, .preview-section-icon, .hr-icon,
+.gear-btn, .pin-btn, .header-icon, .menu-btn, .icon-btn {
+  border: 2px solid var(--dcx-blue-ink) !important;
+  border-radius: 12px !important;
+  color: var(--dcx-blue-ink) !important;
+  background-color: var(--dcx-blue-soft) !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+.shop-compact-icon:hover, .node-icon:hover, .skill-item:hover .skill-icon, .project-card:hover .project-icon,
+.card:hover .shop-compact-icon, .tool-card:hover .tool-card-icon, .tool-card:hover .row-icon, .icon-btn:hover,
+.gear-btn:hover, .pin-btn:hover, .menu-btn:hover {
+  border-color: var(--dcx-copper-ink) !important;
+  color: var(--dcx-copper-ink) !important;
+}
+/* Insignias de estado / marca: azul */
+.status-badge, .readonly-badge, .balance-realtime-badge, .history-badge-sync, .local-count-badge,
+.onboarding-subtitle-chip, .author-tag, .brand-tag, .eyebrow {
+  border: 1.5px solid var(--dcx-blue-ink) !important;
+  color: var(--dcx-blue-ink) !important;
+  background-color: var(--dcx-blue-soft) !important;
+  background-image: none !important;
+  border-radius: 999px !important;
+}
+/* Pasos, chips destacados y numeración: naranja/cobre */
+.step-num, .step-number, .page-number, .slide-number, .folio-pill, .badge, .chip, .chip-open,
+.panel-tags span, .panel-tags a, .ai-limit-indicator, .wizard-step-num, .tag {
+  border: 1.5px solid var(--dcx-copper-ink) !important;
+  color: var(--dcx-copper-ink) !important;
+  background-color: var(--dcx-copper-soft) !important;
+  background-image: none !important;
+  border-radius: 999px !important;
+}
+.step-num, .step-number, .page-number, .slide-number, .wizard-step-num {
+  border-radius: 12px !important;
+  font-weight: 800 !important;
+}
+/* Separadores y reglas cálidas */
+hr, .divider, [class*="divider"], .panel-divider, .onboarding-card-divider {
+  background: var(--dcx-copper-line) !important;
+  background-image: none !important;
+  border-color: var(--dcx-copper-line) !important;
+  height: 2px !important;
+  opacity: .85 !important;
+}
+/* Barra cálida bajo títulos de portada/sección */
+.hero-title::after, .section-title::after, .splash-title::after {
+  content: "" !important;
+  display: block !important;
+  width: 92px !important;
+  height: 4px !important;
+  margin-top: 10px !important;
+  border-radius: 999px !important;
+  background: var(--dcx-copper-ink) !important;
+}
+::selection { background: var(--dcx-blue-soft) !important; color: inherit !important; }
+
+.project-card, .panel-card, .promoted-section { border-top-color: var(--dcx-copper-ink) !important; }
+.project-icon, .panel-initials, .theme-option-icon, .search-icon { border-color: var(--dcx-blue-ink) !important; color: var(--dcx-blue-ink) !important; background-color: var(--dcx-blue-soft) !important; }
+.status-badge { border-color: var(--dcx-blue-ink) !important; color: var(--dcx-blue-ink) !important; background-color: var(--dcx-blue-soft) !important; }
+.panel-tags span, .panel-tags a { border-color: var(--dcx-copper-ink) !important; color: var(--dcx-copper-ink) !important; background-color: var(--dcx-copper-soft) !important; }
+.panel-divider { background: var(--dcx-copper-ink) !important; }
+.search-box { border-color: var(--dcx-blue-line) !important; }
+.project-title { color: var(--dcx-blue-ink) !important; }
+.project-link, .btn-visit, .create-website-btn, .btn-primary { background: var(--dcx-red) !important; border-color: var(--dcx-red) !important; color: var(--dcx-on-red) !important; background-image: none !important; box-shadow: none !important; }
+.project-link:hover, .btn-visit:hover, .create-website-btn:hover, .btn-primary:hover { background: var(--dcx-red-hover) !important; border-color: var(--dcx-red-hover) !important; }
+

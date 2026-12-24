@@ -169,11 +169,11 @@ window.BIN_CONFIG = BIN_CONFIG;
         top: 20px;
         left: 50%;
         transform: translateX(-50%) translateY(-100px);
-        background: linear-gradient(135deg, #667eea, #764ba2);
+        background: linear-gradient(135deg, #6db8ff, #4a5767);
         color: white;
         padding: 12px 20px;
         border-radius: 8px;
-        box-shadow: 0 4px 20px rgba(102, 126, 234, 0.4);
+        box-shadow: 0 4px 20px rgba(109, 184, 255, 0.4);
         z-index: 10001;
         display: flex;
         align-items: center;
@@ -233,13 +233,13 @@ window.BIN_CONFIG = BIN_CONFIG;
         position: fixed;
         top: 20px;
         right: 20px;
-        background: rgba(20, 20, 30, 0.95);
-        border: 2px solid #667eea;
+        background: rgba(17, 24, 35, 0.95);
+        border: 2px solid #6db8ff;
         border-radius: 12px;
         padding: 20px;
         z-index: 10000;
         min-width: 280px;
-        box-shadow: 0 10px 40px rgba(102, 126, 234, 0.3);
+        box-shadow: 0 10px 40px rgba(109, 184, 255, 0.3);
         backdrop-filter: blur(10px);
       }
       
@@ -253,7 +253,7 @@ window.BIN_CONFIG = BIN_CONFIG;
       .api-monitor-title {
         font-size: 16px;
         font-weight: 600;
-        color: #667eea;
+        color: #6db8ff;
         display: flex;
         align-items: center;
         gap: 8px;
@@ -306,7 +306,7 @@ window.BIN_CONFIG = BIN_CONFIG;
       }
       
       .api-toggle-switch.active {
-        background: #667eea;
+        background: #6db8ff;
       }
       
       .api-toggle-slider {
@@ -333,9 +333,9 @@ window.BIN_CONFIG = BIN_CONFIG;
       }
       
       .api-config-btn {
-        background: rgba(102, 126, 234, 0.2);
-        border: 1px solid #667eea;
-        color: #667eea;
+        background: rgba(109, 184, 255, 0.2);
+        border: 1px solid #6db8ff;
+        color: #6db8ff;
         padding: 8px 16px;
         border-radius: 6px;
         cursor: pointer;
@@ -346,7 +346,7 @@ window.BIN_CONFIG = BIN_CONFIG;
       }
       
       .api-config-btn:hover {
-        background: rgba(102, 126, 234, 0.3);
+        background: rgba(109, 184, 255, 0.3);
       }
       
       .api-config-panel {
@@ -354,13 +354,13 @@ window.BIN_CONFIG = BIN_CONFIG;
         top: 50%;
         left: 50%;
         transform: translate(-50%, -50%);
-        background: rgba(20, 20, 30, 0.98);
-        border: 2px solid #667eea;
+        background: rgba(17, 24, 35, 0.98);
+        border: 2px solid #6db8ff;
         border-radius: 12px;
         padding: 25px;
         z-index: 10002;
         min-width: 350px;
-        box-shadow: 0 10px 40px rgba(102, 126, 234, 0.4);
+        box-shadow: 0 10px 40px rgba(109, 184, 255, 0.4);
         display: none;
       }
       
@@ -378,7 +378,7 @@ window.BIN_CONFIG = BIN_CONFIG;
       .api-config-title {
         font-size: 18px;
         font-weight: 600;
-        color: #667eea;
+        color: #6db8ff;
       }
       
       .api-config-close {
@@ -425,11 +425,11 @@ window.BIN_CONFIG = BIN_CONFIG;
       
       .api-config-input:focus {
         outline: none;
-        border-color: #667eea;
+        border-color: #6db8ff;
       }
       
       .api-config-save {
-        background: #667eea;
+        background: #6db8ff;
         border: none;
         color: white;
         padding: 10px 20px;
@@ -442,7 +442,7 @@ window.BIN_CONFIG = BIN_CONFIG;
       }
       
       .api-config-save:hover {
-        background: #5568d3;
+        background: #6db8ff;
       }
       
       .api-config-reset {
@@ -459,8 +459,8 @@ window.BIN_CONFIG = BIN_CONFIG;
       }
       
       .api-config-reset:hover {
-        border-color: #667eea;
-        color: #667eea;
+        border-color: #6db8ff;
+        color: #6db8ff;
       }
     `;
     document.head.appendChild(panelStyles);
